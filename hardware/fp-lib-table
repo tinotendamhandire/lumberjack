@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "axe-controller")(type "KiCad")(uri "${KIPRJMOD}/axe-controller.pretty")(options "")(descr "Project footprints"))
+)

@@ -2,3 +2,10 @@ target/
 .DS_Store
 NOTES-internal.md
 backups/
+# local simulator state
+tools/ctl-sim/settings.bin
+# KiCad temp files
+hardware/*-backups/
+hardware/fp-info-cache
+hardware/*.lck
+hardware/_autosave-*

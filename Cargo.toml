@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/axe-proto",
+    "crates/ctl-core",
+    "crates/profile-axefx2",
+    "tools/axe-desk",
+    "tools/ctl-sim",
+]
+# The ESP32-C3 sniffer builds for RISC-V with its own toolchain (rust-toolchain.toml, .cargo/config.toml).
+exclude = ["firmware/sniffer-c3"]
