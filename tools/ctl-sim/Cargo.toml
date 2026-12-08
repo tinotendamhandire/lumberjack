@@ -1,0 +1,12 @@
+[package]
+name = "ctl-sim"
+version = "0.1.0"
+edition = "2021"
+description = "Mac simulator of the Punk Axe controller: the firmware's own core and Axe-Fx II profile, driving the real Axe over USB"
+
+[dependencies]
+ctl-core = { path = "../../crates/ctl-core" }
+profile-axefx2 = { path = "../../crates/profile-axefx2" }
+axe-proto = { path = "../../crates/axe-proto" }
+eframe = { version = "0.37", default-features = false, features = ["glow", "default_fonts"] }
+midir = "0.11"

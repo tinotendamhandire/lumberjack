@@ -1,0 +1,9 @@
+[package]
+name = "axe-desk"
+version = "0.1.0"
+edition = "2021"
+description = "Desktop Axe-Fx II SysEx monitor over USB MIDI, using the same decoder as the controller"
+
+[dependencies]
+axe-proto = { path = "../../crates/axe-proto" }
+midir = "0.11"

@@ -2,3 +2,5 @@ target/
 .DS_Store
 NOTES-internal.md
 backups/
+# local simulator state
+tools/ctl-sim/settings.bin
