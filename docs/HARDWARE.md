@@ -4,6 +4,8 @@ One shielded Cat5e/Cat6 cable from the pedal to a small box next to the Axe carr
 power**. The box plugs into the Axe's MIDI IN and MIDI OUT with two short DIN leads, and the plug-pack plugs into the box.
 Nothing else runs to the pedal.
 
+The pedal's board and chassis are in `hardware/` (see `hardware/README.md`); its RJ45 uses this pinout.
+
 ```
  PEDAL                          one Cat5e/Cat6 cable                  BOX (next to the Axe)
  EtherCon jack  ═══════════════════════════════════════════════════  EtherCon/RJ45 jack ──┬── DIN lead → Axe MIDI IN

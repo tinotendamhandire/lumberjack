@@ -15,13 +15,17 @@ crates/
 tools/
   axe-desk/             Mac CLI: listen to the Axe, run timed test scripts, stress tests, and the Axe-Edit proxy
   ctl-sim/              Mac app: the pedal to scale, running ctl-core + profile-axefx2 against the real or fake Axe
+hardware/               the pedal's PCB (KiCad, board rev 2.2: order this one) and chassis (STEP, STL, DXF):
+  fab/                  JLCPCB-ready Gerber zip
+  chassis/              assembly.step, sides, flat patterns for the top sheet, ribs, bracket and MDF base
+  generator/            Python scripts that rebuild the schematic, board, routing and chassis
 firmware/
   sniffer-c3/           shelved ESP32-C3 sniffer (not in the workspace; own RISC-V toolchain). Has the MIDI circuits
 docs/
   MEASUREMENTS.md       what was measured on the real Axe (latencies, stream behaviour, stress results)
   PROTOCOL-NOTES.md     how Axe-Edit talks to the Axe, message by message
   FIRMWARE-DESIGN.md    the controller design and the state of the implementation
-  HARDWARE.md           the final pedal's one-cable (EtherCon) wiring
+  HARDWARE.md           the one-cable (EtherCon) snake: pinout, pedal end, box end
 captures/               raw logs from the real Axe; two are replayed by the tests
 scripts/                axe-desk test scripts (--script) and mark.sh (drops a marker into a proxy log)
 ```
