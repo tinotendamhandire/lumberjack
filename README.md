@@ -7,7 +7,11 @@ preset names, which blocks are on, scenes, tempo, tuner and looper all show on t
 - 240×64 LCD, 4 endless edit knobs, 2 expression pedals
 - ESP32-S3, 5-pin DIN to the Axe, or one Cat5e "snake" cable that carries both MIDI directions and power
 
-![Board rev 2.2, routed](docs/images/pcb-rev2.2.png)
+![The simulator running the firmware's code against a fake Axe](docs/images/ctl-sim.png)
+
+*The Mac simulator (`tools/ctl-sim`) runs the same controller code the pedal will run. Here it's in demo mode against a
+fake Axe that uses the preset names read from the real one: the LCD shows the preset, scene, tempo and blocks, the LEDs
+show which blocks are on, and the panel on the right shows the link to the Axe.*
 
 ## Status
 
@@ -21,6 +25,8 @@ preset names, which blocks are on, scenes, tempo, tuner and looper all show on t
 | ESP32-S3 firmware | Not started. It needs the board |
 
 ## Hardware
+
+![Board rev 2.2, routed](docs/images/pcb-rev2.2.png)
 
 Two-layer board, 204 × 110 mm, 91 parts. Design notes, parts changes and the checks to do before power-up are in
 [hardware/README.md](hardware/README.md).
