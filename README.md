@@ -1,4 +1,4 @@
-# Punk Axe
+# Lumberjack
 
 A DIY MIDI foot controller for the Fractal Axe-Fx II that stays in sync with the Axe instead of just firing commands:
 preset names, which blocks are on, scenes, tempo, tuner and looper all show on the pedal.
