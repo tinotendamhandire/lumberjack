@@ -1,0 +1,27 @@
+[package]
+name = "axe-sniffer"
+version = "0.1.0"
+edition = "2021"
+description = "ESP32-C3 MIDI sniffer that logs and decodes everything an Axe-Fx II sends"
+
+[[bin]]
+name = "axe-sniffer"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+axe-proto = { path = "../axe-proto" }
+esp-hal = { version = "1.2", features = ["esp32c3", "unstable"] }
+esp-println = { version = "0.18", features = ["esp32c3"] }
+esp-backtrace = { version = "0.20", features = ["esp32c3", "panic-handler", "println"] }
+esp-bootloader-esp-idf = { version = "0.6", features = ["esp32c3"] }
+
+[profile.dev]
+opt-level = "s"
+
+[profile.release]
+opt-level = "s"
+debug = 2
+lto = "fat"
+codegen-units = 1

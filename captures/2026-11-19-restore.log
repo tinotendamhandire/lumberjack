@@ -1,0 +1,24 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] > sx 0x3C F0 00 01 74 03 3C 02 11 29 F7
+[    0.147] < RESPONSE to 0x3C: code 0 (OK)
+[    0.402] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[    0.404] < SCENE 1 (raw 0)
+[    0.607] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    0.607] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    0.607] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    0.607] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    0.610] < PRESET NUMBER 273
+[    0.610] < SCENE 1 (raw 0)
+[    0.613] < BLOCKS 6 in preset
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+[    0.613] < SCENE 1 (raw 0)
+[    0.614] < OTHER function 0x2A, 1 data bytes: 00
+[    0.912] > sx 0x42 F0 00 01 74 03 42 44 F7
+[    0.915] < RESPONSE to 0x42: code 0 (OK)
+---- message counts ----
+  blocks               1
+  multipurpose         2
+  other                1
+  preset number        1
+  scene                3

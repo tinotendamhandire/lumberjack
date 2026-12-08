@@ -1,0 +1,240 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] ==== A: DISCONNECTED (0x42) - PC to 274
+[    0.000] > sx 0x42 F0 00 01 74 03 42 44 F7
+[    0.002] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[    1.504] > raw B0 00 02
+[    1.504] > raw C0 12
+[    4.006] ==== A2: scene CC34 -> scene 2
+[    4.006] > raw B0 22 01
+[    6.509] ==== A3: scene CC34 -> scene 1
+[    6.509] > raw B0 22 00
+[    9.010] ==== A4: PC back to 273
+[    9.011] > raw B0 00 02
+[    9.011] > raw C0 11
+[   11.516] ==== B: CONNECTED (0x08)
+[   11.516] > sx 0x08 F0 00 01 74 03 08 0E F7
+[   11.518] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[   11.576] < beat
+[   12.076] < beat  (+500 ms)
+[   12.576] < beat  (+499 ms)
+[   13.076] < beat  (+500 ms)
+[   13.577] < beat  (+500 ms)
+[   14.020] ==== B1: PC latency x6 (274/273)
+[   14.022] > raw B0 00 02
+[   14.022] > raw C0 12
+[   14.157] < beat  (+579 ms)
+[   14.326] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[   14.608] < beat  (+451 ms)
+[   15.108] < beat  (+500 ms)
+[   15.608] < beat  (+500 ms)
+[   15.608] < tempo ~119.1 BPM (from 8 beats)
+[   16.027] > raw B0 00 02
+[   16.027] > raw C0 11
+[   16.157] < beat  (+548 ms)
+[   16.325] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   16.638] < beat  (+480 ms)
+[   17.138] < beat  (+499 ms)
+[   17.638] < beat  (+500 ms)
+[   18.031] > raw B0 00 02
+[   18.031] > raw C0 12
+[   18.170] < beat  (+532 ms)
+[   18.325] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[   18.670] < beat  (+500 ms)
+[   19.170] < beat  (+500 ms)
+[   19.670] < beat  (+499 ms)
+[   19.670] < tempo ~118.3 BPM (from 8 beats)
+[   20.036] > raw B0 00 02
+[   20.036] > raw C0 11
+[   20.200] < beat  (+530 ms)
+[   20.325] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   20.699] < beat  (+499 ms)
+[   21.199] < beat  (+500 ms)
+[   21.699] < beat  (+500 ms)
+[   22.038] > raw B0 00 02
+[   22.038] > raw C0 12
+[   22.231] < beat  (+532 ms)
+[   22.325] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[   22.731] < beat  (+500 ms)
+[   23.231] < beat  (+500 ms)
+[   23.731] < beat  (+500 ms)
+[   23.732] < tempo ~118.2 BPM (from 8 beats)
+[   24.043] > raw B0 00 02
+[   24.043] > raw C0 11
+[   24.261] < beat  (+529 ms)
+[   24.325] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   24.761] < beat  (+500 ms)
+[   25.261] < beat  (+500 ms)
+[   25.761] < beat  (+500 ms)
+[   26.261] < beat  (+500 ms)
+[   26.545] ==== B2: PC only, no bank select (should land in current bank 2)
+[   26.546] > raw C0 12
+[   26.794] < beat  (+532 ms)
+[   26.825] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[   27.293] < beat  (+499 ms)
+[   27.793] < beat  (+500 ms)
+[   27.793] < tempo ~118.2 BPM (from 8 beats)
+[   28.293] < beat  (+500 ms)
+[   28.551] > raw C0 11
+[   28.822] < beat  (+529 ms)
+[   28.825] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   29.322] < beat  (+500 ms)
+[   29.822] < beat  (+500 ms)
+[   30.322] < beat  (+500 ms)
+[   30.822] < beat  (+500 ms)
+[   31.054] ==== B3: scene CC34 -> scene 2
+[   31.054] > raw B0 22 01
+[   31.322] < beat  (+500 ms)
+[   31.326] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   31.823] < beat  (+500 ms)
+[   31.823] < tempo ~119.1 BPM (from 8 beats)
+[   32.323] < beat  (+500 ms)
+[   32.823] < beat  (+500 ms)
+[   33.323] < beat  (+500 ms)
+[   33.556] ==== B4: scene CC34 -> scene 1
+[   33.556] > raw B0 22 00
+[   33.823] < beat  (+499 ms)
+[   33.825] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   34.323] < beat  (+500 ms)
+[   34.823] < beat  (+500 ms)
+[   35.323] < beat  (+500 ms)
+[   35.823] < beat  (+499 ms)
+[   35.823] < tempo ~120.1 BPM (from 8 beats)
+[   36.060] ==== B5: scene set by SysEx 0x29 01 then 0x29 00
+[   36.061] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[   36.062] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   36.323] < beat  (+500 ms)
+[   36.325] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   36.823] < beat  (+500 ms)
+[   37.323] < beat  (+500 ms)
+[   37.823] < beat  (+500 ms)
+[   38.323] < beat  (+499 ms)
+[   38.565] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   38.567] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   38.823] < beat  (+500 ms)
+[   38.825] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   39.323] < beat  (+500 ms)
+[   39.824] < beat  (+500 ms)
+[   39.824] < tempo ~120.0 BPM (from 8 beats)
+[   40.323] < beat  (+499 ms)
+[   40.823] < beat  (+500 ms)
+[   41.070] ==== B6: Drive 1 bypass CC49 127 (engage) then 0 (bypass)
+[   41.070] > raw B0 31 7F
+[   41.323] < beat  (+500 ms)
+[   41.823] < beat  (+500 ms)
+[   42.323] < beat  (+500 ms)
+[   42.823] < beat  (+500 ms)
+[   43.072] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   43.076] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[   43.077] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   43.323] < beat  (+500 ms)
+[   43.823] < beat  (+500 ms)
+[   43.823] < tempo ~120.0 BPM (from 8 beats)
+[   44.323] < beat  (+499 ms)
+[   44.823] < beat  (+500 ms)
+[   45.077] > raw B0 31 00
+[   45.323] < beat  (+500 ms)
+[   45.823] < beat  (+500 ms)
+[   46.324] < beat  (+500 ms)
+[   46.823] < beat  (+499 ms)
+[   47.081] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   47.085] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[   47.085] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   47.323] < beat  (+500 ms)
+[   47.823] < beat  (+500 ms)
+[   47.823] < tempo ~120.1 BPM (from 8 beats)
+[   48.323] < beat  (+500 ms)
+[   48.823] < beat  (+500 ms)
+[   49.083] ==== B7: Drive 1 X/Y CC108 0 (Y) then 127 (X)
+[   49.083] > raw B0 6C 00
+[   49.323] < beat  (+500 ms)
+[   49.823] < beat  (+499 ms)
+[   50.323] < beat  (+500 ms)
+[   50.824] < beat  (+500 ms)
+[   51.087] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   51.091] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[   51.092] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   51.324] < beat  (+500 ms)
+[   51.824] < beat  (+500 ms)
+[   51.824] < tempo ~120.0 BPM (from 8 beats)
+[   52.324] < beat  (+500 ms)
+[   52.824] < beat  (+500 ms)
+[   53.089] > raw B0 6C 7F
+[   53.324] < beat  (+499 ms)
+[   53.824] < beat  (+499 ms)
+[   54.324] < beat  (+500 ms)
+[   54.824] < beat  (+500 ms)
+[   55.093] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   55.097] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[   55.097] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   55.324] < beat  (+499 ms)
+[   55.824] < beat  (+500 ms)
+[   55.824] < tempo ~120.1 BPM (from 8 beats)
+[   56.324] < beat  (+500 ms)
+[   56.824] < beat  (+500 ms)
+[   57.098] ==== Z: final state query
+[   57.098] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   57.098] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   57.100] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   57.101] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   57.324] < beat  (+499 ms)
+[   57.824] < beat  (+500 ms)
+[   58.102] ==== end
+---- message counts ----
+  blocks               4
+  firmware             1
+  front panel change   4
+  multipurpose         1
+  preset number        9
+  scene                7
+  tempo beat           93

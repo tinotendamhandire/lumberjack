@@ -1,0 +1,191 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.001] ==== connect + looper notifications on
+[    0.001] > sx 0x08 F0 00 01 74 03 08 0E F7
+[    0.005] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[    0.303] > sx 0x23 F0 00 01 74 03 23 01 24 F7
+[    0.304] < RESPONSE to 0x23: code 0 (OK)
+               F0 00 01 74 03 64 23 00 41 F7
+[    0.607] ==== single preset name? 0x15 with an index (preset 5, then 273)
+[    0.607] > sx 0x15 F0 00 01 74 03 15 00 05 16 F7
+[    0.611] < OTHER function 0x15, 34 data bytes: 00 05 43 72 75 6E 63 68 20 72 68 79 74 68 6D 20 20 20 20 20 20 20 20 20 ...
+               F0 00 01 74 03 15 00 05 43 72 75 6E 63 68 20 72 68 79 74 68 6D 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 05 F7
+[    0.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.012] > sx 0x15 F0 00 01 74 03 15 02 11 00 F7
+[    1.016] < OTHER function 0x15, 34 data bytes: 02 11 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 ...
+               F0 00 01 74 03 15 02 11 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 10 F7
+[    1.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.416] ==== bypass via param 255: Drive 1 (05 01) value 0, read blocks
+[    1.416] > sx 0x02 F0 00 01 74 03 02 05 01 7F 01 00 00 00 01 7F F7
+[    1.418] < OTHER function 0x02, 13 data bytes: 05 01 7F 01 00 00 00 65 00 00 01 00 00
+               F0 00 01 74 03 02 05 01 7F 01 00 00 00 65 00 00 01 00 00 1A F7
+[    1.720] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    1.724] < BLOCKS 6 in preset
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    1.724] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    1.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.023] ==== bypass via param 255: Drive 1 value 1, read blocks
+[    2.024] > sx 0x02 F0 00 01 74 03 02 05 01 7F 01 01 00 00 01 7E F7
+[    2.026] < OTHER function 0x02, 13 data bytes: 05 01 7F 01 01 00 00 65 00 00 01 00 00
+               F0 00 01 74 03 02 05 01 7F 01 01 00 00 65 00 00 01 00 00 1B F7
+[    2.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.328] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    2.333] < BLOCKS 6 in preset
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[    2.333] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    2.631] ==== X/Y: Drive 1 to Y then X
+[    2.631] > sx 0x11 F0 00 01 74 03 11 05 01 01 12 F7
+[    2.635] < OTHER function 0x11, 3 data bytes: 05 01 01
+               F0 00 01 74 03 11 05 01 01 12 F7
+[    2.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.808] < tempo ~186.3 BPM (from 8 beats)
+[    2.936] > sx 0x11 F0 00 01 74 03 11 05 01 00 13 F7
+[    2.939] < OTHER function 0x11, 3 data bytes: 05 01 00
+               F0 00 01 74 03 11 05 01 00 13 F7
+[    3.239] ==== tap tempo CC14, 4 taps at 500 ms, then read tempo (0x2F)
+[    3.239] > raw B0 0E 7F
+[    3.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.742] > raw B0 0E 7F
+[    3.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.246] > raw B0 0E 7F
+[    4.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.749] > raw B0 0E 7F
+[    4.784] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    4.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.352] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    5.354] < OTHER function 0x2F, 2 data bytes: 77 00
+               F0 00 01 74 03 2F 77 00 5E F7
+[    5.653] ==== looper CC28 (record?)
+[    5.653] > raw B0 1C 7F
+[    5.783] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.283] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.475] < tempo ~131.0 BPM (from 8 beats)
+[    6.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.856] ==== looper CC29 (play?)
+[    6.856] > raw B0 1D 7F
+[    7.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    7.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.056] ==== looper CC31 (overdub?)
+[    8.056] > raw B0 1F 7F
+[    8.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.259] ==== looper CC29 again (play/stop?)
+[    9.259] > raw B0 1D 7F
+[    9.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.785] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.461] ==== looper CC121 (undo?)
+[   10.461] > raw B0 79 7F
+[   10.510] < tempo ~119.1 BPM (from 8 beats)
+[   10.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.666] ==== looper CC30 (once?) and CC32 (reverse?) CC120 (half?)
+[   11.666] > raw B0 1E 7F
+[   11.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.871] > raw B0 20 7F
+[   13.283] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   13.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.075] > raw B0 78 7F
+[   14.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.545] < tempo ~119.0 BPM (from 8 beats)
+[   14.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.279] ==== looper: stop via CC29 if playing, undo again
+[   15.279] > raw B0 1D 7F
+[   15.284] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.083] > raw B0 79 7F
+[   16.285] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.884] ==== param read of one param: Drive 1 param 1 (get)
+[   16.884] > sx 0x02 F0 00 01 74 03 02 05 01 01 00 00 00 00 00 01 F7
+[   16.887] < OTHER function 0x02, 17 data bytes: 05 01 01 00 31 53 01 34 00 00 00 00 34 2E 31 33 00
+               F0 00 01 74 03 02 05 01 01 00 31 53 01 34 00 00 00 00 34 2E 31 33 00 4E F7
+[   17.187] ==== restore
+[   17.187] > sx 0x3C F0 00 01 74 03 3C 02 11 29 F7
+[   17.337] < RESPONSE to 0x3C: code 0 (OK)
+               F0 00 01 74 03 64 3C 00 5E F7
+[   17.338] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   17.338] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.591] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   17.593] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   17.784] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   17.784] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.796] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   17.796] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   17.796] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   17.796] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   17.798] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   17.801] < BLOCKS 6 in preset
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[   17.801] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   17.802] < OTHER function 0x2F, 2 data bytes: 3A 01
+               F0 00 01 74 03 2F 3A 01 12 F7
+[   17.802] < OTHER function 0x2A, 1 data bytes: 00
+               F0 00 01 74 03 2A 00 2C F7
+[   18.054] < tempo ~136.9 BPM (from 8 beats)
+[   18.198] > sx 0x23 F0 00 01 74 03 23 00 25 F7
+[   18.200] < RESPONSE to 0x23: code 0 (OK)
+               F0 00 01 74 03 64 23 00 41 F7
+[   18.401] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   18.403] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+---- message counts ----
+  blocks               3
+  firmware             1
+  front panel change   2
+  looper               35
+  multipurpose         4
+  other                10
+  preset number        2
+  scene                4
+  tempo beat           42

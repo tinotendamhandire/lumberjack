@@ -1,0 +1,731 @@
+# Scene changes the way the pedal does them: 0x29 n, then reads; the Axe's 0x21 ~400 ms later; then the 0x21 follow-up reads.
+sx 08
+wait 300
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 1
+sx 29 00
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 2
+sx 29 01
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 3
+sx 29 02
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 4
+sx 29 03
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 5
+sx 29 04
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 6
+sx 29 05
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 7
+sx 29 06
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark scene 8
+sx 29 07
+wait 6
+sx 0E
+wait 6
+sx 2A
+wait 450
+sx 29 7F
+wait 6
+sx 0E
+wait 6
+sx 2F
+wait 6
+sx 2A
+wait 250
+mark back to scene 1
+sx 29 00
+wait 300
+mark ping
+sx 14
+wait 500
+sx 14
+wait 500

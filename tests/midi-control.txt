@@ -1,0 +1,79 @@
+# PC / scene CC / bypass CC on channel 1, first while disconnected, then after 0x08.
+# Preset 274 = bank 2 (CC0=2), PC 18. Preset 273 = bank 2, PC 17. Scene select = CC34. Drive 1 bypass = CC49.
+mark A: DISCONNECTED (0x42) - PC to 274
+sx 42
+wait 1500
+raw B0 00 02
+raw C0 12
+wait 2500
+mark A2: scene CC34 -> scene 2
+raw B0 22 01
+wait 2500
+mark A3: scene CC34 -> scene 1
+raw B0 22 00
+wait 2500
+mark A4: PC back to 273
+raw B0 00 02
+raw C0 11
+wait 2500
+mark B: CONNECTED (0x08)
+sx 08
+wait 2500
+mark B1: PC latency x6 (274/273)
+raw B0 00 02
+raw C0 12
+wait 2000
+raw B0 00 02
+raw C0 11
+wait 2000
+raw B0 00 02
+raw C0 12
+wait 2000
+raw B0 00 02
+raw C0 11
+wait 2000
+raw B0 00 02
+raw C0 12
+wait 2000
+raw B0 00 02
+raw C0 11
+wait 2500
+mark B2: PC only, no bank select (should land in current bank 2)
+raw C0 12
+wait 2000
+raw C0 11
+wait 2500
+mark B3: scene CC34 -> scene 2
+raw B0 22 01
+wait 2500
+mark B4: scene CC34 -> scene 1
+raw B0 22 00
+wait 2500
+mark B5: scene set by SysEx 0x29 01 then 0x29 00
+sx 29 01
+wait 2500
+sx 29 00
+wait 2500
+mark B6: Drive 1 bypass CC49 127 (engage) then 0 (bypass)
+raw B0 31 7F
+wait 2000
+sx 0E
+wait 2000
+raw B0 31 00
+wait 2000
+sx 0E
+wait 2000
+mark B7: Drive 1 X/Y CC108 0 (Y) then 127 (X)
+raw B0 6C 00
+wait 2000
+sx 0E
+wait 2000
+raw B0 6C 7F
+wait 2000
+sx 0E
+wait 2000
+mark Z: final state query
+sx 14
+sx 29 7F
+wait 1000
+mark end

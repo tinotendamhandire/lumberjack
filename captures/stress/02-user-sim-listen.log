@@ -1,0 +1,181 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+Press Enter to quit.
+[    0.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    0.950] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    1.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    1.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    2.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    2.780] < tempo ~186.3 BPM (from 8 beats)
+[    2.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    3.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    3.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    4.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    4.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    5.363] < tempo ~186.2 BPM (from 8 beats)
+[    5.449] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    5.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    6.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    6.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    7.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    7.943] < tempo ~186.4 BPM (from 8 beats)
+[    7.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    8.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    8.950] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    9.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[    9.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   10.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   10.524] < tempo ~186.3 BPM (from 8 beats)
+[   10.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   11.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   11.951] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   12.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   12.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   13.105] < tempo ~186.3 BPM (from 8 beats)
+[   13.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   13.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   14.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   14.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   15.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   15.687] < tempo ~186.2 BPM (from 8 beats)
+[   15.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   16.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   16.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   17.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   17.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   18.268] < tempo ~186.3 BPM (from 8 beats)
+[   18.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   18.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   19.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   19.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   20.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   20.850] < tempo ~186.3 BPM (from 8 beats)
+[   20.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   21.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   21.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   22.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   22.948] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   23.431] < tempo ~186.3 BPM (from 8 beats)
+[   23.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   23.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   24.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   24.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   25.448] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   25.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   26.012] < tempo ~186.3 BPM (from 8 beats)
+[   26.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   26.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   27.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   27.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   28.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   28.594] < tempo ~186.3 BPM (from 8 beats)
+[   28.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   29.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   29.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   30.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   30.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   31.175] < tempo ~186.3 BPM (from 8 beats)
+[   31.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   31.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   32.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   32.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   33.449] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   33.757] < tempo ~186.3 BPM (from 8 beats)
+[   33.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   34.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   34.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   35.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   35.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   36.338] < tempo ~186.3 BPM (from 8 beats)
+[   36.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   36.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   37.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   37.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   38.449] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   38.920] < tempo ~186.3 BPM (from 8 beats)
+[   38.947] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   39.447] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+[   39.949] < LOOPER stopped pos 0%
+               F0 00 01 74 03 23 00 00 25 F7
+---- message counts ----
+  looper               80
+  tempo beat           124

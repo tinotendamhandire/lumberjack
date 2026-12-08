@@ -1,0 +1,2598 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] > sx 0x08 F0 00 01 74 03 08 0E F7
+[    0.002] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[    0.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    0.303] ==== scene 1
+[    0.304] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[    0.305] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.311] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    0.314] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    0.315] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.319] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    0.321] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    0.748] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    0.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    0.756] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    0.774] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    0.774] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.776] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.781] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    0.785] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    0.785] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.789] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    0.791] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    0.797] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    0.798] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    0.799] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    0.820] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    1.049] ==== scene 2
+[    1.049] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[    1.051] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.056] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    1.059] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    1.060] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.063] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    1.065] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    1.249] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    1.249] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.256] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    1.274] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    1.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    1.515] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    1.517] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.522] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    1.526] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    1.526] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    1.530] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    1.532] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    1.537] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    1.539] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    1.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.792] ==== scene 3
+[    1.792] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[    1.794] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    1.799] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    1.803] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    1.803] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    1.806] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    1.808] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    2.248] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    2.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.256] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    2.261] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    2.262] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    2.267] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    2.271] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    2.271] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    2.273] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    2.273] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    2.275] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    2.277] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    2.282] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    2.283] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    2.293] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    2.312] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    2.534] ==== scene 4
+[    2.534] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[    2.536] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    2.542] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    2.545] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    2.545] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    2.549] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    2.551] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    2.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    2.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.756] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    2.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    2.775] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    2.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    2.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    3.001] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    3.003] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    3.008] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    3.012] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    3.012] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    3.015] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    3.017] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    3.022] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    3.024] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    3.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.273] ==== scene 5
+[    3.274] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[    3.276] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.280] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    3.283] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    3.284] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.288] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    3.290] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    3.740] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    3.742] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    3.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.747] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    3.751] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    3.751] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.754] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    3.756] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    3.756] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.761] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    3.763] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    3.781] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    3.781] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    3.803] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    3.821] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    4.016] ==== scene 6
+[    4.016] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[    4.019] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.023] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    4.026] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    4.026] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.030] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    4.033] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    4.151] < tempo ~120.1 BPM (from 8 beats)
+[    4.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    4.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.257] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.275] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    4.275] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.299] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    4.318] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    4.481] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    4.484] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.489] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    4.492] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    4.493] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    4.497] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    4.499] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    4.503] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    4.505] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    4.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.756] ==== scene 7
+[    4.756] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[    4.758] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    4.763] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    4.766] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    4.766] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    4.770] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    4.772] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    5.223] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    5.225] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    5.231] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    5.234] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    5.234] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    5.237] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    5.239] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    5.243] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    5.245] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    5.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    5.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.261] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    5.280] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    5.281] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[    5.303] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    5.319] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    5.497] ==== scene 8
+[    5.497] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[    5.499] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.505] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    5.508] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    5.508] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.511] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    5.513] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    5.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    5.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.756] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.773] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    5.774] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    5.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    5.965] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    5.967] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.973] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    5.976] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    5.976] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[    5.980] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    5.982] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    5.987] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    5.989] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    6.243] ==== scene 1
+[    6.243] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[    6.245] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    6.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.250] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    6.253] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    6.253] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.257] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.257] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    6.259] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    6.284] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    6.284] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.306] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    6.322] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    6.710] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    6.712] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.717] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    6.720] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    6.721] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    6.725] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    6.727] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    6.731] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    6.733] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    6.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.982] ==== scene 2
+[    6.982] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[    6.984] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    6.989] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    6.992] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    6.992] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    6.996] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    6.998] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    7.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    7.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    7.256] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    7.273] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    7.273] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    7.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    7.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    7.447] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    7.449] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    7.455] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    7.458] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    7.459] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[    7.462] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    7.464] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    7.469] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    7.471] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    7.724] ==== scene 3
+[    7.724] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[    7.726] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    7.732] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    7.735] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    7.735] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    7.739] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    7.741] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    7.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    7.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    7.757] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    7.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    7.775] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    7.799] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    7.816] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    8.152] < tempo ~120.1 BPM (from 8 beats)
+[    8.191] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    8.193] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    8.199] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    8.202] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    8.203] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[    8.206] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    8.208] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    8.213] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    8.215] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    8.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.468] ==== scene 4
+[    8.468] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[    8.470] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.475] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    8.479] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    8.479] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.482] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    8.484] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    8.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    8.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.756] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.773] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    8.774] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.796] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    8.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    8.933] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    8.935] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.940] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    8.943] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    8.943] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[    8.946] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    8.948] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    8.953] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    8.954] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    9.205] ==== scene 5
+[    9.205] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[    9.207] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.213] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    9.216] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    9.216] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.220] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    9.222] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    9.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[    9.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.256] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.275] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    9.276] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    9.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    9.675] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[    9.677] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.682] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    9.685] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    9.685] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[    9.689] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[    9.691] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[    9.696] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    9.698] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[    9.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.948] ==== scene 6
+[    9.948] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[    9.950] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    9.955] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[    9.959] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[    9.959] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[    9.962] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[    9.964] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   10.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   10.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.256] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   10.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   10.274] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   10.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   10.313] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   10.412] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   10.414] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   10.420] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   10.423] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   10.423] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   10.426] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   10.428] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   10.434] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   10.436] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   10.688] ==== scene 7
+[   10.688] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[   10.690] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   10.694] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   10.697] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   10.698] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   10.702] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   10.704] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   10.749] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   10.749] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.757] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   10.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   10.774] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   10.796] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   10.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   11.156] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   11.158] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   11.164] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   11.167] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   11.168] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   11.171] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   11.174] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   11.178] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   11.180] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   11.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.433] ==== scene 8
+[   11.433] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[   11.435] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.441] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   11.444] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   11.444] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.448] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   11.450] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   11.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   11.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.755] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.773] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   11.773] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   11.813] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   11.900] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   11.902] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.907] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   11.910] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   11.911] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   11.915] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   11.917] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   11.922] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   11.924] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   12.152] < tempo ~120.1 BPM (from 8 beats)
+[   12.172] ==== scene 1
+[   12.172] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   12.174] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.178] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   12.182] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   12.182] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.186] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   12.188] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   12.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   12.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.256] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   12.274] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   12.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   12.638] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   12.641] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.646] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   12.649] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   12.649] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   12.653] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   12.655] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   12.660] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   12.662] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   12.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.914] ==== scene 2
+[   12.914] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[   12.916] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   12.920] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   12.924] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   12.924] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   12.927] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   12.929] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   13.248] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   13.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   13.256] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   13.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   13.274] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   13.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   13.314] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   13.380] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   13.382] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   13.387] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   13.390] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   13.390] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   13.393] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   13.396] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   13.401] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   13.403] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   13.655] ==== scene 3
+[   13.655] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[   13.657] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   13.662] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   13.665] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   13.665] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   13.670] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   13.672] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   13.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   13.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   13.756] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   13.773] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   13.773] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   13.795] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   13.813] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   14.125] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   14.127] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   14.132] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   14.135] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   14.135] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   14.139] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   14.141] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   14.146] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   14.148] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   14.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.398] ==== scene 4
+[   14.398] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[   14.400] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.405] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   14.408] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   14.408] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.413] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   14.415] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   14.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   14.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.756] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.773] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   14.773] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.796] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   14.813] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   14.864] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   14.866] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.871] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   14.875] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   14.875] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   14.879] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   14.881] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   14.887] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   14.889] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   15.139] ==== scene 5
+[   15.139] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[   15.141] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.146] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   15.149] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   15.150] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.153] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   15.155] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   15.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   15.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.256] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.273] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   15.274] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.296] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   15.312] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   15.605] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   15.607] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.613] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   15.616] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   15.616] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   15.620] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   15.622] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   15.627] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   15.629] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   15.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.882] ==== scene 6
+[   15.882] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[   15.884] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   15.890] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   15.893] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   15.893] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   15.898] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   15.900] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   16.152] < tempo ~120.1 BPM (from 8 beats)
+[   16.249] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   16.249] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.258] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   16.275] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   16.275] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   16.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   16.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   16.352] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   16.354] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   16.359] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   16.363] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   16.363] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   16.367] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   16.369] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   16.374] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   16.376] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   16.629] ==== scene 7
+[   16.629] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[   16.631] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   16.636] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   16.639] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   16.640] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   16.644] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   16.646] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   16.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   16.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.756] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   16.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   16.774] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   16.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   16.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   17.098] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   17.100] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   17.105] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   17.109] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   17.109] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   17.113] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   17.115] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   17.120] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   17.122] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   17.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.375] ==== scene 8
+[   17.376] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[   17.377] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.383] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   17.387] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   17.387] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.389] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   17.391] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   17.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   17.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.756] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   17.775] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   17.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   17.845] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   17.847] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.851] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   17.854] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   17.854] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   17.858] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   17.860] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   17.865] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   17.867] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   18.118] ==== scene 1
+[   18.118] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   18.120] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.125] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   18.128] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   18.129] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.133] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   18.135] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   18.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   18.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   18.256] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   18.275] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   18.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   18.585] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   18.587] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.591] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   18.595] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   18.595] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   18.598] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   18.600] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   18.605] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   18.607] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   18.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   18.858] ==== scene 2
+[   18.859] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[   18.860] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   18.865] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   18.868] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   18.868] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   18.872] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   18.874] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   19.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   19.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   19.256] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   19.272] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   19.273] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   19.295] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   19.312] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   19.325] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   19.327] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   19.332] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   19.336] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   19.336] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   19.340] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   19.342] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   19.348] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   19.350] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   19.601] ==== scene 3
+[   19.601] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[   19.603] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   19.607] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   19.611] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   19.611] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   19.615] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   19.617] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   19.748] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   19.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   19.757] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   19.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   19.774] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   19.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   19.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   20.069] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   20.070] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   20.075] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   20.078] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   20.078] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   20.082] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   20.084] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   20.089] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   20.091] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   20.152] < tempo ~120.1 BPM (from 8 beats)
+[   20.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   20.342] ==== scene 4
+[   20.342] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[   20.344] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.349] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   20.352] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   20.352] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.355] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   20.357] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   20.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   20.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   20.756] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.776] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   20.776] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.799] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   20.811] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   20.812] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.816] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   20.818] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   20.821] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   20.821] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   20.824] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   20.826] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   20.832] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   20.834] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   21.086] ==== scene 5
+[   21.086] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[   21.088] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.094] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   21.097] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   21.097] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.101] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   21.103] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   21.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   21.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   21.256] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   21.274] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   21.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   21.556] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   21.557] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.563] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   21.567] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   21.567] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   21.570] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   21.572] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   21.578] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   21.579] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   21.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   21.831] ==== scene 6
+[   21.831] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[   21.833] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   21.838] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   21.841] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   21.841] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   21.845] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   21.847] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   22.248] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   22.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   22.257] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   22.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   22.274] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   22.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   22.297] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   22.299] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   22.305] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   22.308] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   22.308] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   22.313] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   22.315] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   22.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   22.319] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   22.321] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   22.571] ==== scene 7
+[   22.572] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[   22.574] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   22.579] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   22.582] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   22.582] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   22.586] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   22.588] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   22.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   22.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   22.756] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   22.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   22.774] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   22.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   22.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   23.040] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   23.042] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   23.046] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   23.050] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   23.050] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   23.053] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   23.055] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   23.060] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   23.063] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   23.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   23.315] ==== scene 8
+[   23.315] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[   23.318] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.323] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   23.326] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   23.326] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.330] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   23.332] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   23.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   23.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   23.757] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   23.775] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.782] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   23.784] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.789] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   23.792] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   23.792] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   23.796] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   23.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   23.798] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   23.803] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   23.805] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   23.822] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   24.056] ==== scene 1
+[   24.057] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   24.059] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.064] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   24.067] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   24.067] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.071] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   24.074] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   24.152] < tempo ~120.1 BPM (from 8 beats)
+[   24.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   24.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   24.256] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.276] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   24.276] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   24.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   24.523] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   24.525] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.530] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   24.534] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   24.534] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.538] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   24.540] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   24.545] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   24.547] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   24.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   24.796] ==== scene 2
+[   24.796] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[   24.798] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   24.803] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   24.806] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   24.807] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   24.810] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   24.812] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   25.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   25.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   25.256] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   25.265] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   25.267] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   25.273] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   25.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   25.274] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   25.276] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   25.277] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   25.280] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   25.282] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   25.288] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   25.290] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   25.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   25.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   25.538] ==== scene 3
+[   25.538] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[   25.540] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   25.545] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   25.548] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   25.548] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   25.552] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   25.554] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   25.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   25.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   25.756] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   25.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   25.775] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   25.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   25.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   26.006] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   26.008] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   26.013] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   26.016] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   26.016] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   26.019] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   26.021] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   26.027] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   26.029] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   26.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   26.281] ==== scene 4
+[   26.282] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[   26.284] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.288] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   26.291] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   26.292] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.295] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   26.297] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   26.745] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   26.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   26.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   26.748] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.751] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   26.755] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   26.755] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.756] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.759] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   26.761] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   26.767] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   26.769] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   26.772] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   26.773] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   26.780] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   26.789] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   27.022] ==== scene 5
+[   27.022] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[   27.024] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.029] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   27.032] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   27.032] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.036] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   27.038] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   27.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   27.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   27.256] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   27.274] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.296] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   27.312] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   27.488] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   27.490] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.495] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   27.499] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   27.499] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   27.502] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   27.504] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   27.509] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   27.511] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   27.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   27.764] ==== scene 6
+[   27.764] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[   27.766] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   27.772] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   27.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   27.775] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   27.779] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   27.781] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   28.152] < tempo ~120.1 BPM (from 8 beats)
+[   28.231] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   28.233] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   28.238] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   28.242] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   28.243] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   28.245] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   28.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   28.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   28.248] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   28.251] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   28.253] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   28.263] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   28.286] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   28.286] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   28.310] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   28.328] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   28.505] ==== scene 7
+[   28.506] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[   28.507] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.513] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   28.516] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   28.517] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.519] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   28.521] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   28.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   28.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   28.756] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   28.776] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.798] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   28.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   28.972] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   28.974] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.980] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   28.983] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   28.983] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   28.987] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   28.989] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   28.995] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   28.997] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   29.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   29.248] ==== scene 8
+[   29.248] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[   29.250] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.255] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   29.258] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   29.259] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.263] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   29.265] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   29.718] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   29.719] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.725] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   29.728] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   29.729] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.733] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   29.735] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   29.740] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   29.741] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   29.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   29.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   29.756] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   29.775] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   29.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   29.814] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   29.990] ==== scene 1
+[   29.990] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   29.992] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   29.997] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   30.000] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   30.001] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   30.004] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   30.006] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   30.248] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   30.248] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   30.257] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   30.275] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   30.276] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   30.299] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   30.319] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   30.457] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   30.459] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   30.464] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   30.467] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   30.468] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   30.472] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   30.474] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   30.479] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   30.481] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   30.733] ==== scene 2
+[   30.733] > sx 0x29 F0 00 01 74 03 29 01 2E F7
+[   30.735] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   30.741] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   30.744] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   30.744] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   30.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   30.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   30.747] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   30.749] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   30.764] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   30.783] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   30.784] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   30.807] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   30.825] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   31.202] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   31.204] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   31.210] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   31.213] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   31.213] < SCENE 2 (raw 1)
+               F0 00 01 74 03 29 01 2E F7
+[   31.217] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   31.219] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   31.224] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   31.226] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   31.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   31.475] ==== scene 3
+[   31.475] > sx 0x29 F0 00 01 74 03 29 02 2D F7
+[   31.477] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.483] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   31.486] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   31.486] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.490] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   31.492] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   31.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   31.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   31.756] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   31.774] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   31.816] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   31.941] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   31.943] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.947] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   31.950] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   31.950] < SCENE 3 (raw 2)
+               F0 00 01 74 03 29 02 2D F7
+[   31.954] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   31.956] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   31.961] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   31.963] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   32.152] < tempo ~120.1 BPM (from 8 beats)
+[   32.214] ==== scene 4
+[   32.214] > sx 0x29 F0 00 01 74 03 29 03 2C F7
+[   32.216] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.222] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   32.225] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   32.225] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.228] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   32.230] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   32.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   32.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   32.255] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   32.274] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   32.315] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   32.683] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   32.685] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.690] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   32.694] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   32.694] < SCENE 4 (raw 3)
+               F0 00 01 74 03 29 03 2C F7
+[   32.697] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   32.699] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   32.704] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   32.706] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   32.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   32.958] ==== scene 5
+[   32.958] > sx 0x29 F0 00 01 74 03 29 04 2B F7
+[   32.960] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   32.966] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   32.969] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   32.969] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   32.973] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   32.975] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   33.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   33.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   33.256] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   33.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   33.274] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   33.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   33.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   33.424] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   33.426] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   33.431] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   33.434] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   33.434] < SCENE 5 (raw 4)
+               F0 00 01 74 03 29 04 2B F7
+[   33.438] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   33.440] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   33.444] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   33.446] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   33.698] ==== scene 6
+[   33.698] > sx 0x29 F0 00 01 74 03 29 05 2A F7
+[   33.700] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   33.705] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   33.709] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   33.709] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   33.712] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   33.714] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   33.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   33.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   33.756] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   33.774] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   33.774] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   33.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   33.815] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   34.164] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   34.166] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   34.171] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   34.174] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   34.174] < SCENE 6 (raw 5)
+               F0 00 01 74 03 29 05 2A F7
+[   34.177] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   34.180] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   34.184] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   34.185] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   34.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   34.439] ==== scene 7
+[   34.439] > sx 0x29 F0 00 01 74 03 29 06 29 F7
+[   34.441] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.445] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   34.448] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   34.448] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.453] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   34.455] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   34.747] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   34.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   34.756] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.775] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   34.775] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.797] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   34.817] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   34.906] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   34.908] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.913] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   34.916] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   34.917] < SCENE 7 (raw 6)
+               F0 00 01 74 03 29 06 29 F7
+[   34.920] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   34.922] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   34.927] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   34.929] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   35.180] ==== scene 8
+[   35.180] > sx 0x29 F0 00 01 74 03 29 07 28 F7
+[   35.182] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.187] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   35.190] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   35.190] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.194] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   35.196] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   35.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   35.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   35.255] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.273] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   35.274] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.297] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   35.314] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   35.648] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   35.650] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.655] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   35.658] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   35.658] < SCENE 8 (raw 7)
+               F0 00 01 74 03 29 07 28 F7
+[   35.662] > sx 0x2F F0 00 01 74 03 2F 29 F7
+[   35.664] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   35.670] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   35.672] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   35.748] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   35.921] ==== back to scene 1
+[   35.921] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   35.923] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   36.153] < tempo ~120.1 BPM (from 8 beats)
+[   36.226] ==== ping
+[   36.226] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   36.228] < PRESET NUMBER 280
+               F0 00 01 74 03 14 02 18 08 F7
+[   36.247] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[   36.247] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+[   36.257] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   36.274] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   36.274] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   36.298] < OTHER function 0x2F, 2 data bytes: 78 00
+               F0 00 01 74 03 2F 78 00 51 F7
+[   36.316] < OTHER function 0x2A, 1 data bytes: 01
+               F0 00 01 74 03 2A 01 2D F7
+[   36.731] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   36.733] < PRESET NUMBER 280
+               F0 00 01 74 03 14 02 18 08 F7
+[   36.747] < LOOPER stopped pos -
+               F0 00 01 74 03 23 00 7F 5A F7
+---- message counts ----
+  blocks               145
+  firmware             1
+  front panel change   49
+  looper               74
+  other                242
+  preset number        2
+  scene                291
+  tempo beat           75

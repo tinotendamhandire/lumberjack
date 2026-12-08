@@ -1,0 +1,95 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] > sx 0x08 F0 00 01 74 03 08 0E F7
+[    0.002] < FIRMWARE 29.04
+[    0.210] > sx 0x3C F0 00 01 74 03 3C 00 15 2F F7
+[    0.393] < RESPONSE to 0x3C: code 0 (OK)
+[    0.674] < PRESET NUMBER 21
+[    0.718] > sx 0x23 F0 00 01 74 03 23 01 24 F7
+[    0.721] < RESPONSE to 0x23: code 0 (OK)
+[    1.178] < LOOPER REV HALF pos -
+[    1.328] ==== clear REV and HALF (value 0)
+[    1.328] > raw B0 20 00
+[    1.674] < LOOPER HALF pos -
+[    2.037] > raw B0 78 00
+[    2.176] < LOOPER stopped pos -
+[    2.674] < LOOPER stopped pos -
+[    2.745] ==== CC28 127,0 (record?)
+[    2.745] > raw B0 1C 7F
+[    2.815] > raw B0 1C 00
+[    3.174] < LOOPER stopped pos -
+[    3.674] < LOOPER stopped pos -
+[    4.173] < LOOPER stopped pos -
+[    4.522] < tempo ~120.1 BPM (from 8 beats)
+[    4.673] < LOOPER stopped pos -
+[    4.824] ==== CC29 127,0 (play?)
+[    4.824] > raw B0 1D 7F
+[    4.893] > raw B0 1D 00
+[    5.173] < LOOPER stopped pos -
+[    5.673] < LOOPER stopped pos -
+[    6.173] < LOOPER stopped pos -
+[    6.401] ==== CC31 127,0 (overdub?)
+[    6.401] > raw B0 1F 7F
+[    6.466] > raw B0 1F 00
+[    6.674] < LOOPER stopped pos -
+[    7.174] < LOOPER stopped pos -
+[    7.674] < LOOPER stopped pos -
+[    7.974] ==== CC31 127,0 again
+[    7.974] > raw B0 1F 7F
+[    8.043] > raw B0 1F 00
+[    8.175] < LOOPER stopped pos -
+[    8.522] < tempo ~120.1 BPM (from 8 beats)
+[    8.674] < LOOPER stopped pos -
+[    9.176] < LOOPER stopped pos -
+[    9.551] ==== CC29 127,0 (stop?)
+[    9.551] > raw B0 1D 7F
+[    9.621] > raw B0 1D 00
+[    9.674] < LOOPER stopped pos -
+[   10.176] < LOOPER stopped pos -
+[   10.674] < LOOPER stopped pos -
+[   11.131] ==== CC30 127,0 (once?)
+[   11.131] > raw B0 1E 7F
+[   11.174] < LOOPER stopped pos -
+[   11.199] > raw B0 1E 00
+[   11.673] < LOOPER stopped pos -
+[   12.173] < LOOPER stopped pos -
+[   12.523] < tempo ~120.1 BPM (from 8 beats)
+[   12.674] < LOOPER stopped pos -
+[   12.709] ==== CC29 127,0 (stop?)
+[   12.709] > raw B0 1D 7F
+[   12.770] > raw B0 1D 00
+[   13.174] < LOOPER stopped pos -
+[   13.676] < LOOPER stopped pos -
+[   14.174] < LOOPER stopped pos -
+[   14.276] ==== CC121 127,0 (undo) x2
+[   14.276] > raw B0 79 7F
+[   14.345] > raw B0 79 00
+[   14.675] < LOOPER stopped pos -
+[   15.174] < LOOPER stopped pos -
+[   15.355] > raw B0 79 7F
+[   15.422] > raw B0 79 00
+[   15.674] < LOOPER UNDO pos -
+[   16.174] < LOOPER stopped pos -
+[   16.431] ==== restore
+[   16.431] > sx 0x23 F0 00 01 74 03 23 00 25 F7
+[   16.433] < RESPONSE to 0x23: code 0 (OK)
+[   16.523] < tempo ~120.0 BPM (from 8 beats)
+[   16.641] > sx 0x3C F0 00 01 74 03 3C 02 11 29 F7
+[   16.789] < RESPONSE to 0x3C: code 0 (OK)
+[   16.789] < PRESET NUMBER 273
+[   17.049] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   17.051] < SCENE 1 (raw 0)
+[   17.174] < FRONT PANEL CHANGE
+[   17.256] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   17.258] < OTHER function 0x2A, 1 data bytes: 00
+[   17.460] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   17.462] < RESPONSE to 0x42: code 0 (OK)
+---- message counts ----
+  firmware             1
+  front panel change   1
+  looper               31
+  multipurpose         5
+  other                1
+  preset number        2
+  scene                1
+  tempo beat           35

@@ -1,0 +1,455 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] > sx 0x08 F0 00 01 74 03 08 0E F7
+[    0.002] < FIRMWARE 29.04
+[    0.303] ==== TUNER on/off x5
+[    0.303] > raw B0 0F 7F
+[    0.303] > sx 0x38 F0 00 01 74 03 38 00 3E F7
+[    0.311] < TUNER Eb string 4 raw 14 (-49)
+[    0.312] < RESPONSE to 0x38: code 0 (OK)
+[    0.409] < LOOPER stopped pos -
+[    0.572] < TUNER Eb string 4 raw 14 (-49)
+[    0.872] < TUNER Eb string 4 raw 14 (-49)
+[    0.909] < LOOPER stopped pos -
+[    1.007] > raw B0 0F 00
+[    1.309] > raw B0 0F 7F
+[    1.309] > sx 0x38 F0 00 01 74 03 38 00 3E F7
+[    1.317] < TUNER Eb string 4 raw 14 (-49)
+[    1.318] < RESPONSE to 0x38: code 0 (OK)
+[    1.409] < LOOPER stopped pos -
+[    1.572] < TUNER Eb string 4 raw 14 (-49)
+[    1.822] < TUNER Eb string 4 raw 14 (-49)
+[    1.909] < LOOPER stopped pos -
+[    2.012] > raw B0 0F 00
+[    2.313] > raw B0 0F 7F
+[    2.313] > sx 0x38 F0 00 01 74 03 38 00 3E F7
+[    2.321] < TUNER Eb string 4 raw 14 (-49)
+[    2.322] < RESPONSE to 0x38: code 0 (OK)
+[    2.409] < LOOPER stopped pos -
+[    2.572] < TUNER Eb string 4 raw 14 (-49)
+[    2.822] < TUNER Eb string 4 raw 14 (-49)
+[    2.909] < LOOPER stopped pos -
+[    3.017] > raw B0 0F 00
+[    3.322] > raw B0 0F 7F
+[    3.322] > sx 0x38 F0 00 01 74 03 38 00 3E F7
+[    3.329] < TUNER Eb string 4 raw 14 (-49)
+[    3.330] < RESPONSE to 0x38: code 0 (OK)
+[    3.409] < LOOPER stopped pos -
+[    3.622] < TUNER Eb string 4 raw 14 (-49)
+[    3.872] < TUNER Eb string 4 raw 14 (-49)
+[    3.911] < LOOPER stopped pos -
+[    4.025] > raw B0 0F 00
+[    4.317] < tempo ~120.1 BPM (from 8 beats)
+[    4.327] > raw B0 0F 7F
+[    4.327] > sx 0x38 F0 00 01 74 03 38 00 3E F7
+[    4.334] < TUNER Eb string 4 raw 14 (-49)
+[    4.335] < RESPONSE to 0x38: code 0 (OK)
+[    4.409] < LOOPER stopped pos -
+[    4.622] < TUNER D  string 4 raw 60 (-3)
+[    4.910] < LOOPER stopped pos -
+[    4.911] < TUNER D  string 4 raw 75 (+12)
+[    5.030] > raw B0 0F 00
+[    5.334] ==== ping after tuner
+[    5.334] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    5.336] < PRESET NUMBER 280
+[    5.409] < LOOPER stopped pos -
+[    5.735] ==== KNOBS: amp param dump + 20 writes
+[    5.735] > sx 0x01 F0 00 01 74 03 01 6A 00 6D F7
+[    5.761] < OTHER function 0x32, 3 data bytes: 01 75 00
+[    5.763] < OTHER function 0x01, 27 data bytes: 6A 00 00 00 0A 00 00 04 00 00 02 02 50 4C 45 58 49 20 35 30 57 20 4E 52 ...
+[    5.765] < OTHER function 0x01, 17 data bytes: 6A 00 01 00 5A 1E 02 47 00 00 00 00 35 2E 36 30 00
+[    5.766] < OTHER function 0x01, 17 data bytes: 6A 00 02 00 60 75 02 5C 00 00 00 00 37 2E 33 30 00
+[    5.767] < OTHER function 0x01, 17 data bytes: 6A 00 03 00 32 66 02 58 00 00 00 00 37 2E 30 30 00
+[    5.769] < OTHER function 0x01, 17 data bytes: 6A 00 04 00 7F 7F 01 3F 00 00 00 00 35 2E 30 30 00
+[    5.770] < OTHER function 0x01, 18 data bytes: 6A 00 05 00 7E 7F 03 7F 00 00 00 00 31 30 2E 30 30 00
+[    5.772] < OTHER function 0x01, 20 data bytes: 6A 00 06 00 00 00 00 00 00 00 00 00 31 30 2E 30 20 48 7A 00
+[    5.774] < OTHER function 0x01, 21 data bytes: 6A 00 07 00 5E 4B 03 72 00 00 00 00 32 35 30 30 31 20 48 7A 00
+[    5.776] < OTHER function 0x01, 21 data bytes: 6A 00 08 00 24 74 01 3C 00 00 00 00 36 30 30 2E 30 20 48 7A 00
+[    5.777] < OTHER function 0x01, 17 data bytes: 6A 00 09 00 19 33 00 0C 00 00 00 00 31 2E 30 30 00
+[    5.779] < OTHER function 0x01, 20 data bytes: 6A 00 0A 00 00 00 00 00 00 00 00 00 31 30 2E 30 20 70 46 00
+[    5.781] < OTHER function 0x01, 21 data bytes: 6A 00 0B 00 7E 7F 03 7F 00 00 00 00 34 30 30 30 30 20 48 7A 00
+[    5.782] < OTHER function 0x01, 20 data bytes: 6A 00 0C 00 12 7A 00 1E 00 00 00 00 33 30 2E 30 20 48 7A 00
+[    5.784] < OTHER function 0x01, 21 data bytes: 6A 00 0D 00 5B 70 02 5B 00 00 00 00 32 31 30 30 30 20 48 7A 00
+[    5.786] < OTHER function 0x01, 17 data bytes: 6A 00 0E 00 01 00 00 2A 00 00 03 00 50 4F 53 54 00
+[    5.788] < OTHER function 0x01, 20 data bytes: 6A 00 0F 00 02 00 00 7F 00 00 02 00 53 55 4D 20 4C 2B 52 00
+[    5.789] < OTHER function 0x01, 17 data bytes: 6A 00 10 00 00 00 00 00 00 00 00 00 30 2E 30 30 00
+[    5.791] < OTHER function 0x01, 18 data bytes: 6A 00 11 00 67 22 02 48 00 00 00 00 30 2E 31 33 36 00
+[    5.792] < OTHER function 0x01, 19 data bytes: 6A 00 12 00 0A 00 00 69 00 00 0C 00 54 52 49 4F 44 45 00
+[    5.794] < OTHER function 0x01, 17 data bytes: 6A 00 13 00 33 26 00 09 00 00 00 00 30 2E 37 35 00
+[    5.795] < OTHER function 0x01, 17 data bytes: 6A 00 14 00 27 0D 01 23 00 00 00 00 32 2E 37 36 00
+[    5.796] < OTHER function 0x01, 21 data bytes: 6A 00 15 00 07 58 02 55 00 00 00 00 2D 31 32 2E 38 20 64 42 00
+[    5.798] < OTHER function 0x01, 16 data bytes: 6A 00 16 00 7F 7F 01 3F 00 00 00 00 30 2E 30 00
+[    5.799] < OTHER function 0x01, 17 data bytes: 6A 00 17 00 00 00 00 1F 00 00 01 00 54 48 52 55 00
+[    5.801] < OTHER function 0x01, 17 data bytes: 6A 00 18 00 14 5C 00 16 00 00 00 00 31 2E 38 30 00
+[    5.803] < OTHER function 0x01, 18 data bytes: 6A 00 19 00 7F 7F 01 3F 00 00 00 00 31 2E 30 30 30 00
+[    5.804] < OTHER function 0x01, 21 data bytes: 6A 00 1A 00 70 68 01 39 00 00 00 00 31 31 34 2E 30 20 48 7A 00
+[    5.806] < OTHER function 0x01, 17 data bytes: 6A 00 1B 00 54 2A 02 4A 00 00 00 00 35 2E 38 33 00
+[    5.808] < OTHER function 0x01, 17 data bytes: 6A 00 1C 00 00 00 00 3F 00 00 00 00 31 2E 30 30 00
+[    5.809] < OTHER function 0x01, 21 data bytes: 6A 00 1D 00 6E 65 02 58 00 00 00 00 32 35 30 2E 30 20 48 7A 00
+[    5.811] < OTHER function 0x01, 19 data bytes: 6A 00 1E 00 00 00 00 00 00 00 05 00 4E 4F 52 4D 41 4C 00
+[    5.813] < OTHER function 0x01, 19 data bytes: 6A 00 1F 00 00 00 00 00 00 00 00 00 31 2E 30 20 70 46 00
+[    5.815] < OTHER function 0x01, 20 data bytes: 6A 00 20 00 00 00 00 00 00 00 00 00 32 2E 30 30 20 48 7A 00
+[    5.816] < OTHER function 0x01, 18 data bytes: 6A 00 21 00 70 7A 01 3E 00 00 00 00 30 2E 34 39 30 00
+[    5.818] < OTHER function 0x01, 20 data bytes: 6A 00 22 00 01 00 00 01 00 00 6B 00 44 45 46 41 55 4C 54 00
+[    5.820] < OTHER function 0x01, 21 data bytes: 6A 00 23 00 7F 7F 01 3F 00 00 00 00 31 30 2E 30 30 20 6D 73 00
+[    5.821] < OTHER function 0x01, 18 data bytes: 6A 00 24 00 60 75 01 3C 00 00 00 00 30 2E 34 38 30 00
+[    5.822] < OTHER function 0x01, 22 data bytes: 6A 00 25 00 21 00 00 63 00 00 2A 00 50 4C 45 58 49 20 35 30 57 00
+[    5.824] < OTHER function 0x01, 18 data bytes: 6A 00 26 00 19 33 01 2C 00 00 00 00 30 2E 33 35 30 00
+[    5.825] < OTHER function 0x01, 16 data bytes: 6A 00 27 00 00 00 00 00 00 00 01 00 4F 46 46 00
+[    5.827] < OTHER function 0x01, 16 data bytes: 6A 00 28 00 00 00 00 00 00 00 01 00 4F 46 46 00
+[    5.828] < OTHER function 0x01, 18 data bytes: 6A 00 29 00 68 3A 02 4E 00 00 00 00 31 2E 36 39 37 00
+[    5.830] < OTHER function 0x01, 18 data bytes: 6A 00 2A 00 56 27 02 49 00 00 00 00 30 2E 31 35 35 00
+[    5.832] < OTHER function 0x01, 20 data bytes: 6A 00 2B 00 24 74 01 3C 00 00 00 00 31 32 30 30 20 48 7A 00
+[    5.833] < OTHER function 0x01, 17 data bytes: 6A 00 2C 00 7F 7F 02 5F 00 00 00 00 37 2E 35 30 00
+[    5.835] < OTHER function 0x01, 16 data bytes: 6A 00 2D 00 00 00 00 00 00 00 01 00 4F 46 46 00
+[    5.836] < OTHER function 0x01, 17 data bytes: 6A 00 2E 00 6B 62 02 58 00 00 00 00 31 2E 32 30 00
+[    5.838] < OTHER function 0x01, 18 data bytes: 6A 00 2F 00 7F 7F 01 3F 00 00 00 00 31 2E 30 30 30 00
+[    5.840] < OTHER function 0x01, 17 data bytes: 6A 00 30 00 09 2E 03 6A 00 00 00 00 38 2E 34 30 00
+[    5.841] < OTHER function 0x01, 19 data bytes: 6A 00 31 00 00 00 00 00 00 00 02 00 50 52 45 2D 50 49 00
+[    5.843] < OTHER function 0x01, 17 data bytes: 6A 00 32 00 00 00 00 00 00 00 00 00 30 2E 30 30 00
+[    5.845] < OTHER function 0x01, 18 data bytes: 6A 00 33 00 7F 7F 01 3F 00 00 00 00 31 2E 30 30 30 00
+[    5.846] < OTHER function 0x01, 18 data bytes: 6A 00 34 00 7F 7F 01 3F 00 00 00 00 31 30 2E 30 30 00
+[    5.848] < OTHER function 0x01, 18 data bytes: 6A 00 35 00 7F 7F 01 3F 00 00 00 00 31 2E 30 30 30 00
+[    5.849] < OTHER function 0x01, 16 data bytes: 6A 00 36 00 00 00 00 00 00 00 02 00 4F 46 46 00
+[    5.850] < OTHER function 0x01, 17 data bytes: 6A 00 37 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.851] < OTHER function 0x01, 17 data bytes: 6A 00 38 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.853] < OTHER function 0x01, 17 data bytes: 6A 00 39 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.855] < OTHER function 0x01, 17 data bytes: 6A 00 3A 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.856] < OTHER function 0x01, 17 data bytes: 6A 00 3B 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.858] < OTHER function 0x01, 17 data bytes: 6A 00 3C 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.859] < OTHER function 0x01, 17 data bytes: 6A 00 3D 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.861] < OTHER function 0x01, 17 data bytes: 6A 00 3E 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.862] < OTHER function 0x01, 19 data bytes: 6A 00 3F 00 1E 0A 02 42 00 00 00 00 35 32 2E 30 20 25 00
+[    5.864] < OTHER function 0x01, 20 data bytes: 6A 00 40 00 54 57 00 15 00 00 00 00 32 2E 32 30 20 6D 73 00
+[    5.866] < OTHER function 0x01, 20 data bytes: 6A 00 41 00 25 37 01 2D 00 00 00 00 35 2E 32 30 20 6D 73 00
+[    5.868] < OTHER function 0x01, 21 data bytes: 6A 00 42 00 7E 7F 03 7F 00 00 00 00 34 30 30 30 30 20 48 7A 00
+[    5.870] < OTHER function 0x01, 21 data bytes: 6A 00 43 00 7E 7F 03 7F 00 00 00 00 34 30 30 30 30 20 48 7A 00
+[    5.871] < OTHER function 0x01, 22 data bytes: 6A 00 44 00 02 00 00 17 00 00 0B 00 45 4C 33 34 2F 36 43 41 37 00
+[    5.873] < OTHER function 0x01, 23 data bytes: 6A 00 45 00 00 00 00 00 00 00 08 00 31 32 41 58 37 41 20 53 59 4C 00
+[    5.875] < OTHER function 0x01, 17 data bytes: 6A 00 46 00 07 4D 02 52 00 00 00 00 36 2E 35 31 00
+[    5.876] < OTHER function 0x01, 18 data bytes: 6A 00 47 00 00 00 00 00 00 00 00 00 30 2E 31 30 30 00
+[    5.877] < OTHER function 0x01, 20 data bytes: 6A 00 48 00 7F 7F 01 3F 00 00 00 00 31 30 30 30 20 48 7A 00
+[    5.879] < OTHER function 0x01, 17 data bytes: 6A 00 49 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.880] < OTHER function 0x01, 17 data bytes: 6A 00 4A 00 7F 7F 01 3F 00 00 00 00 35 2E 30 30 00
+[    5.882] < OTHER function 0x01, 17 data bytes: 6A 00 4B 00 00 00 00 00 00 00 00 00 30 2E 30 30 00
+[    5.884] < OTHER function 0x01, 21 data bytes: 6A 00 4C 00 55 2A 01 2A 00 00 00 00 2D 34 30 2E 30 20 64 42 00
+[    5.885] < OTHER function 0x01, 18 data bytes: 6A 00 4D 00 7F 7F 01 3F 00 00 00 00 31 2E 30 30 30 00
+[    5.887] < OTHER function 0x01, 16 data bytes: 6A 00 4E 00 00 00 00 00 00 00 01 00 4F 46 46 00
+[    5.889] < OTHER function 0x01, 17 data bytes: 6A 00 4F 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.890] < OTHER function 0x01, 19 data bytes: 6A 00 50 00 3E 0C 03 62 00 00 00 00 37 37 2E 34 20 25 00
+[    5.892] < OTHER function 0x01, 20 data bytes: 6A 00 51 00 28 01 01 20 00 00 00 00 33 2E 32 30 20 6D 73 00
+[    5.894] < OTHER function 0x01, 19 data bytes: 6A 00 52 00 00 00 00 7F 00 00 00 00 4C 41 54 45 53 54 00
+[    5.895] < OTHER function 0x01, 18 data bytes: 6A 00 53 00 7F 7F 01 3F 00 00 00 00 30 2E 30 20 25 00
+[    5.897] < OTHER function 0x01, 17 data bytes: 6A 00 54 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.898] < OTHER function 0x01, 17 data bytes: 6A 00 55 00 00 00 00 00 00 00 00 00 30 2E 30 30 00
+[    5.900] < OTHER function 0x01, 15 data bytes: 6A 00 56 00 00 00 00 00 00 00 01 00 41 43 00
+[    5.901] < OTHER function 0x01, 18 data bytes: 6A 00 57 00 36 5B 01 36 00 00 00 00 36 30 20 48 7A 00
+[    5.903] < OTHER function 0x01, 17 data bytes: 6A 00 58 00 4C 19 02 45 00 00 00 00 35 2E 35 30 00
+[    5.904] < OTHER function 0x01, 21 data bytes: 6A 00 59 00 00 00 00 00 00 00 00 00 30 2E 32 30 30 20 48 7A 00
+[    5.905] < OTHER function 0x01, 18 data bytes: 6A 00 5A 00 00 00 00 00 00 00 00 00 30 2E 30 20 25 00
+[    5.907] < OTHER function 0x01, 18 data bytes: 6A 00 5B 00 13 5A 02 55 00 00 00 00 30 2E 34 35 30 00
+[    5.909] < OTHER function 0x01, 26 data bytes: 6A 00 5C 00 02 00 00 1C 00 00 09 00 35 20 42 41 4E 44 20 28 4D 41 52 4B ...
+[    5.911] < OTHER function 0x01, 18 data bytes: 6A 00 5D 00 00 00 00 00 00 00 00 00 30 2E 30 20 25 00
+[    5.913] < OTHER function 0x01, 20 data bytes: 6A 00 5E 00 77 32 01 2C 00 00 00 00 35 2E 30 30 20 6D 73 00
+[    5.914] < OTHER function 0x01, 17 data bytes: 6A 00 5F 00 75 51 00 14 00 00 00 00 31 2E 36 30 00
+[    5.916] < OTHER function 0x01, 15 data bytes: 6A 00 60 00 01 00 00 7F 00 00 01 00 4F 4E 00
+[    5.917] < OTHER function 0x01, 20 data bytes: 6A 00 61 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 20 64 42 00
+[    5.919] < OTHER function 0x01, 19 data bytes: 6A 00 62 00 32 66 01 39 00 00 00 00 2D 30 2E 31 30 30 00
+[    5.921] < OTHER function 0x01, 17 data bytes: 6A 00 63 00 7F 7F 01 3F 00 00 00 00 30 2E 30 30 00
+[    5.922] < OTHER function 0x01, 18 data bytes: 6A 00 64 00 5A 21 02 47 00 00 00 00 33 2E 36 38 30 00
+[    5.924] < OTHER function 0x01, 20 data bytes: 6A 00 65 00 7F 7F 01 3F 00 00 00 00 31 30 30 2E 30 20 25 00
+[    5.926] < OTHER function 0x01, 20 data bytes: 6A 00 66 00 01 00 00 3F 00 00 02 00 50 45 41 4B 49 4E 47 00
+[    5.927] < OTHER function 0x01, 19 data bytes: 6A 00 67 00 1D 69 03 79 00 00 00 00 39 36 2E 30 20 25 00
+[    5.929] < OTHER function 0x01, 16 data bytes: 6A 00 68 00 00 00 00 00 00 00 01 00 4F 46 46 00
+[    5.930] < OTHER function 0x01, 18 data bytes: 6A 00 69 00 55 2A 01 2A 00 00 00 00 34 2E 30 30 30 00
+[    5.931] < OTHER function 0x01, 19 data bytes: 6A 00 6A 00 2E 4F 00 13 00 00 00 00 31 35 2E 35 20 25 00
+[    5.933] < OTHER function 0x01, 21 data bytes: 6A 00 6B 00 6B 62 02 58 00 00 00 00 31 32 2E 30 30 20 6D 73 00
+[    5.935] < OTHER function 0x01, 21 data bytes: 6A 00 6C 00 07 13 03 63 00 00 00 00 32 33 2E 30 30 20 6D 73 00
+[    5.937] < OTHER function 0x01, 19 data bytes: 6A 00 6D 00 00 00 00 00 00 00 01 00 4F 55 54 50 55 54 00
+[    5.938] < OTHER function 0x01, 21 data bytes: 6A 00 6E 00 01 00 00 7F 00 00 01 00 50 52 45 20 50 2E 41 2E 00
+[    5.940] < OTHER function 0x01, 22 data bytes: 6A 00 6F 00 00 00 00 00 00 00 01 00 41 55 54 48 45 4E 54 49 43 00
+[    5.942] < OTHER function 0x01, 18 data bytes: 6A 00 70 00 7F 7F 01 3F 00 00 00 00 30 2E 30 20 25 00
+[    5.943] < OTHER function 0x01, 17 data bytes: 6A 00 71 00 3F 2A 01 2A 00 00 00 00 33 2E 33 33 00
+[    5.945] < OTHER function 0x01, 19 data bytes: 6A 00 72 00 7F 7F 02 5F 00 00 00 00 37 35 2E 30 20 25 00
+[    5.947] < OTHER function 0x01, 17 data bytes: 6A 00 73 00 00 00 00 00 00 00 00 00 30 2E 30 30 00
+[    5.948] < OTHER function 0x01, 21 data bytes: 6A 00 74 00 7F 7F 01 3F 00 00 00 00 32 30 30 2E 30 20 6D 73 00
+[    5.949] < OTHER function 0x33, 1 data bytes: 01
+[    5.949] < LOOPER stopped pos -
+[    6.340] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 20 1C 01 01 53 F7
+[    6.343] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 20 1C 01 26 00 00 00 00 33 2E 30 35 00
+[    6.355] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 4C 1E 01 01 3D F7
+[    6.358] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 4C 1E 01 27 00 00 00 00 33 2E 31 30 00
+[    6.373] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 78 20 01 01 37 F7
+[    6.375] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 78 20 01 27 00 00 00 00 33 2E 31 34 00
+[    6.391] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 24 23 01 01 68 F7
+[    6.394] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 24 23 01 28 00 00 00 00 33 2E 31 39 00
+[    6.409] < LOOPER stopped pos -
+[    6.410] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 50 25 01 01 1A F7
+[    6.413] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 50 25 01 29 00 00 00 00 33 2E 32 33 00
+[    6.427] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 7C 27 01 01 34 F7
+[    6.430] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 7C 27 01 29 00 00 00 00 33 2E 32 38 00
+[    6.443] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 28 2A 01 01 6D F7
+[    6.446] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 28 2A 01 2A 00 00 00 00 33 2E 33 33 00
+[    6.459] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 54 2C 01 01 17 F7
+[    6.462] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 54 2C 01 2A 00 00 00 00 33 2E 33 37 00
+[    6.477] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 00 2F 01 01 40 F7
+[    6.480] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 00 2F 01 2B 00 00 00 00 33 2E 34 32 00
+[    6.496] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 2C 31 01 01 72 F7
+[    6.499] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 2C 31 01 2B 00 00 00 00 33 2E 34 36 00
+[    6.511] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 58 33 01 01 04 F7
+[    6.514] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 58 33 01 2C 00 00 00 00 33 2E 35 31 00
+[    6.528] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 04 36 01 01 5D F7
+[    6.531] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 04 36 01 2D 00 00 00 00 33 2E 35 36 00
+[    6.545] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 30 38 01 01 67 F7
+[    6.548] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 30 38 01 2D 00 00 00 00 33 2E 36 30 00
+[    6.562] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 5C 3A 01 01 09 F7
+[    6.565] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 5C 3A 01 2E 00 00 00 00 33 2E 36 35 00
+[    6.577] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 08 3D 01 01 5A F7
+[    6.580] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 08 3D 01 2E 00 00 00 00 33 2E 36 39 00
+[    6.596] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 34 3F 01 01 64 F7
+[    6.599] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 34 3F 01 2F 00 00 00 00 33 2E 37 34 00
+[    6.611] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 60 41 01 01 4E F7
+[    6.614] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 60 41 01 30 00 00 00 00 33 2E 37 38 00
+[    6.628] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 0C 44 01 01 27 F7
+[    6.631] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 0C 44 01 30 00 00 00 00 33 2E 38 33 00
+[    6.644] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 38 46 01 01 11 F7
+[    6.647] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 38 46 01 31 00 00 00 00 33 2E 38 38 00
+[    6.660] > sx 0x02 F0 00 01 74 03 02 6A 00 01 00 64 48 01 01 43 F7
+[    6.663] < OTHER function 0x02, 17 data bytes: 6A 00 01 00 64 48 01 31 00 00 00 00 33 2E 39 32 00
+[    6.675] ==== ping after knobs
+[    6.675] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    6.677] < PRESET NUMBER 280
+[    6.909] < LOOPER stopped pos -
+[    7.078] ==== EXP: CC16/CC17 sweeps
+[    7.078] > raw B0 10 00
+[    7.078] > raw B0 11 7F
+[    7.084] > raw B0 10 04
+[    7.084] > raw B0 11 7B
+[    7.090] > raw B0 10 08
+[    7.090] > raw B0 11 77
+[    7.097] > raw B0 10 0C
+[    7.097] > raw B0 11 73
+[    7.103] > raw B0 10 10
+[    7.103] > raw B0 11 6F
+[    7.108] > raw B0 10 14
+[    7.108] > raw B0 11 6B
+[    7.114] > raw B0 10 18
+[    7.114] > raw B0 11 67
+[    7.121] > raw B0 10 1C
+[    7.121] > raw B0 11 63
+[    7.127] > raw B0 10 20
+[    7.127] > raw B0 11 5F
+[    7.132] > raw B0 10 24
+[    7.133] > raw B0 11 5B
+[    7.138] > raw B0 10 28
+[    7.139] > raw B0 11 57
+[    7.144] > raw B0 10 2C
+[    7.144] > raw B0 11 53
+[    7.149] > raw B0 10 30
+[    7.150] > raw B0 11 4F
+[    7.156] > raw B0 10 34
+[    7.156] > raw B0 11 4B
+[    7.162] > raw B0 10 38
+[    7.162] > raw B0 11 47
+[    7.168] > raw B0 10 3C
+[    7.168] > raw B0 11 43
+[    7.173] > raw B0 10 40
+[    7.173] > raw B0 11 3F
+[    7.179] > raw B0 10 44
+[    7.179] > raw B0 11 3B
+[    7.186] > raw B0 10 48
+[    7.186] > raw B0 11 37
+[    7.192] > raw B0 10 4C
+[    7.192] > raw B0 11 33
+[    7.198] > raw B0 10 50
+[    7.198] > raw B0 11 2F
+[    7.205] > raw B0 10 54
+[    7.205] > raw B0 11 2B
+[    7.211] > raw B0 10 58
+[    7.211] > raw B0 11 27
+[    7.216] > raw B0 10 5C
+[    7.216] > raw B0 11 23
+[    7.222] > raw B0 10 60
+[    7.222] > raw B0 11 1F
+[    7.228] > raw B0 10 64
+[    7.228] > raw B0 11 1B
+[    7.234] > raw B0 10 68
+[    7.234] > raw B0 11 17
+[    7.239] > raw B0 10 6C
+[    7.239] > raw B0 11 13
+[    7.245] > raw B0 10 70
+[    7.246] > raw B0 11 0F
+[    7.256] > raw B0 10 74
+[    7.256] > raw B0 11 0B
+[    7.262] > raw B0 10 78
+[    7.265] > raw B0 11 07
+[    7.272] > raw B0 10 7C
+[    7.272] > raw B0 11 03
+[    7.278] > raw B0 10 7F
+[    7.278] > raw B0 11 00
+[    7.284] > raw B0 10 7B
+[    7.284] > raw B0 11 04
+[    7.291] > raw B0 10 77
+[    7.291] > raw B0 11 08
+[    7.297] > raw B0 10 73
+[    7.297] > raw B0 11 0C
+[    7.303] > raw B0 10 6F
+[    7.303] > raw B0 11 10
+[    7.309] > raw B0 10 6B
+[    7.309] > raw B0 11 14
+[    7.315] > raw B0 10 67
+[    7.316] > raw B0 11 18
+[    7.328] > raw B0 10 63
+[    7.328] > raw B0 11 1C
+[    7.341] > raw B0 10 5F
+[    7.341] > raw B0 11 20
+[    7.360] > raw B0 10 5B
+[    7.361] > raw B0 11 24
+[    7.367] > raw B0 10 57
+[    7.367] > raw B0 11 28
+[    7.374] > raw B0 10 53
+[    7.374] > raw B0 11 2C
+[    7.380] > raw B0 10 4F
+[    7.384] > raw B0 11 30
+[    7.410] < LOOPER stopped pos -
+[    7.524] > raw B0 10 4B
+[    7.524] > raw B0 11 34
+[    7.531] > raw B0 10 47
+[    7.549] > raw B0 11 38
+[    7.561] > raw B0 10 43
+[    7.561] > raw B0 11 3C
+[    7.572] > raw B0 10 3F
+[    7.572] > raw B0 11 40
+[    7.584] > raw B0 10 3B
+[    7.585] > raw B0 11 44
+[    7.593] > raw B0 10 37
+[    7.593] > raw B0 11 48
+[    7.606] > raw B0 10 33
+[    7.607] > raw B0 11 4C
+[    7.613] > raw B0 10 2F
+[    7.613] > raw B0 11 50
+[    7.621] > raw B0 10 2B
+[    7.621] > raw B0 11 54
+[    7.630] > raw B0 10 27
+[    7.630] > raw B0 11 58
+[    7.636] > raw B0 10 23
+[    7.636] > raw B0 11 5C
+[    7.644] > raw B0 10 1F
+[    7.646] > raw B0 11 60
+[    7.663] > raw B0 10 1B
+[    7.663] > raw B0 11 64
+[    7.674] > raw B0 10 17
+[    7.677] > raw B0 11 68
+[    7.685] > raw B0 10 13
+[    7.685] > raw B0 11 6C
+[    7.693] > raw B0 10 0F
+[    7.693] > raw B0 11 70
+[    7.699] > raw B0 10 0B
+[    7.699] > raw B0 11 74
+[    7.705] > raw B0 10 07
+[    7.706] > raw B0 11 78
+[    7.712] > raw B0 10 03
+[    7.712] > raw B0 11 7C
+[    7.718] ==== ping after exp
+[    7.718] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    7.720] < PRESET NUMBER 280
+[    7.909] < LOOPER stopped pos -
+[    8.120] ==== TAP x8
+[    8.121] > raw B0 0E 7F
+[    8.318] < tempo ~120.0 BPM (from 8 beats)
+[    8.409] < LOOPER stopped pos -
+[    8.525] > raw B0 0E 7F
+[    8.909] < LOOPER stopped pos -
+[    8.928] > raw B0 0E 7F
+[    9.333] > raw B0 0E 7F
+[    9.409] < LOOPER stopped pos -
+[    9.736] > raw B0 0E 7F
+[    9.910] < FRONT PANEL CHANGE
+[    9.910] < LOOPER stopped pos -
+[    9.918] < SCENE 8 (raw 7)
+[    9.936] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+[    9.937] < SCENE 8 (raw 7)
+[    9.959] < OTHER function 0x2F, 2 data bytes: 15 01
+[    9.978] < OTHER function 0x2A, 1 data bytes: 01
+[   10.140] > raw B0 0E 7F
+[   10.409] < LOOPER stopped pos -
+[   10.543] > raw B0 0E 7F
+[   10.909] < LOOPER stopped pos -
+[   10.944] > raw B0 0E 7F
+[   11.349] ==== ping after tap
+[   11.349] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   11.351] < PRESET NUMBER 280
+[   11.410] < LOOPER stopped pos -
+[   11.544] < tempo ~148.9 BPM (from 8 beats)
+[   11.754] ==== LOOPER CC28-31 + 121 presses
+[   11.754] > raw B0 1C 7F
+[   11.754] > raw B0 1C 00
+[   11.910] < LOOPER stopped pos -
+[   12.057] > raw B0 1D 7F
+[   12.057] > raw B0 1D 00
+[   12.359] > raw B0 1F 7F
+[   12.359] > raw B0 1F 00
+[   12.409] < LOOPER stopped pos -
+[   12.661] > raw B0 1E 7F
+[   12.662] > raw B0 1E 00
+[   12.909] < LOOPER stopped pos -
+[   12.965] > raw B0 79 7F
+[   12.965] > raw B0 79 00
+[   13.267] ==== ping after looper
+[   13.267] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   13.270] < PRESET NUMBER 280
+[   13.409] < LOOPER stopped pos -
+[   13.672] ==== restore
+[   13.672] > sx 0x3C F0 00 01 74 03 3C 02 11 29 F7
+[   13.821] < RESPONSE to 0x3C: code 0 (OK)
+[   13.911] < PRESET NUMBER 273
+[   13.911] < LOOPER stopped pos -
+[   13.922] < PRESET NAME "Watching A Tragedy" (18 chars)
+[   13.950] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+[   13.950] < SCENE 1 (raw 0)
+[   13.976] < OTHER function 0x2F, 2 data bytes: 3A 01
+[   13.995] < OTHER function 0x2A, 1 data bytes: 00
+[   14.076] > sx 0x29 F0 00 01 74 03 29 00 2F F7
+[   14.078] < SCENE 1 (raw 0)
+[   14.277] > sx 0x2A F0 00 01 74 03 2A 2C F7
+[   14.279] < OTHER function 0x2A, 1 data bytes: 00
+[   14.411] < FRONT PANEL CHANGE
+[   14.411] < LOOPER stopped pos -
+[   14.420] < SCENE 1 (raw 0)
+[   14.438] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+[   14.438] < SCENE 1 (raw 0)
+[   14.463] < OTHER function 0x2F, 2 data bytes: 3A 01
+[   14.481] < OTHER function 0x2A, 1 data bytes: 00
+[   14.547] < tempo ~160.0 BPM (from 8 beats)
+[   14.581] ==== ping after restore
+[   14.581] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   14.583] < PRESET NUMBER 273
+[   14.911] < LOOPER stopped pos -
+---- message counts ----
+  blocks               3
+  firmware             1
+  front panel change   2
+  looper               30
+  multipurpose         6
+  other                146
+  preset name          1
+  preset number        7
+  scene                6
+  tempo beat           34
+  tuner                85

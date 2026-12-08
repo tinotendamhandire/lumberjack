@@ -1,0 +1,54 @@
+# Looper CC map, on preset 21 (the only preset with a Looper block). No audio, no saving. Ends on 273 / scene 1.
+sx 08
+wait 200
+sx 3C 00 15
+wait 500
+sx 23 01
+wait 600
+mark CC28 (record?)
+raw B0 1C 7F
+wait 1500
+mark CC29 (play?)
+raw B0 1D 7F
+wait 1500
+mark CC31 (overdub?)
+raw B0 1F 7F
+wait 1500
+mark CC31 again (overdub off?)
+raw B0 1F 7F
+wait 1500
+mark CC30 (once?)
+raw B0 1E 7F
+wait 1500
+mark CC32 (reverse?)
+raw B0 20 7F
+wait 1500
+mark CC32 again
+raw B0 20 7F
+wait 1000
+mark CC120 (half speed?)
+raw B0 78 7F
+wait 1500
+mark CC120 again
+raw B0 78 7F
+wait 1000
+mark CC29 (play/stop?)
+raw B0 1D 7F
+wait 1500
+mark CC121 (undo?)
+raw B0 79 7F
+wait 1500
+mark CC121 again
+raw B0 79 7F
+wait 1500
+mark restore
+sx 23 00
+wait 200
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 2A
+wait 200
+sx 42
+wait 200

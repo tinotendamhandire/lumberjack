@@ -1,0 +1,33 @@
+# What turns the Axe's USB stream on and off. Axe-Edit has just quit.
+mark A: listen only, nothing sent
+wait 5000
+mark B: preset number request (0x14)
+sx 14
+wait 5000
+mark C: disconnect (0x42)
+sx 42
+wait 5000
+mark D: preset name request (0x0F) after disconnect
+sx 0F
+wait 4000
+mark E: disconnect, then scene query (0x29 7F)
+sx 42
+wait 3000
+sx 29 7F
+wait 4000
+mark F: disconnect, then block list (0x0E)
+sx 42
+wait 3000
+sx 0E
+wait 4000
+mark G: disconnect, then firmware (0x08)
+sx 42
+wait 3000
+sx 08
+wait 4000
+mark H: disconnect, then looper status off (0x23 00)
+sx 42
+wait 3000
+sx 23 00
+wait 4000
+mark I: end

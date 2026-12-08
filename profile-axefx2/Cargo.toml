@@ -1,0 +1,9 @@
+[package]
+name = "profile-axefx2"
+version = "0.1.0"
+edition = "2021"
+description = "Axe-Fx II device profile for ctl-core, plus a fake Axe for tests and the simulator's demo mode"
+
+[dependencies]
+axe-proto = { path = "../axe-proto" }
+ctl-core = { path = "../ctl-core" }

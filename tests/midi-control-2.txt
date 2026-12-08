@@ -1,0 +1,58 @@
+# Connected. Back to 273, PC timing sweep, query-right-after-PC, Drive 1 bypass and X/Y on 273.
+sx 08
+wait 1500
+mark R: PC to bank 2 / PC 16 (expect 273 given the +1 offset seen)
+raw B0 00 02
+raw C0 10
+wait 2000
+mark Q: query immediately after PC (is the preset loaded before the push?)
+raw C0 11
+sx 14
+sx 0F
+wait 1500
+raw C0 10
+wait 30
+sx 14
+sx 0F
+wait 1500
+mark P: PC phase sweep (sends at +0/+100/.../+400 ms offsets)
+raw C0 11
+wait 1600
+raw C0 10
+wait 1700
+raw C0 11
+wait 1800
+raw C0 10
+wait 1900
+raw C0 11
+wait 2100
+raw C0 10
+wait 2200
+raw C0 11
+wait 2300
+raw C0 10
+wait 2000
+mark B6: on 273, Drive 1 bypass CC49 127 then 0
+sx 0E
+wait 500
+raw B0 31 7F
+wait 1500
+sx 0E
+wait 1000
+raw B0 31 00
+wait 1500
+sx 0E
+wait 1000
+mark B7: Drive 1 X/Y CC108 0 then 127
+raw B0 6C 00
+wait 1500
+sx 0E
+wait 1000
+raw B0 6C 7F
+wait 1500
+sx 0E
+wait 1000
+mark Z
+sx 14
+sx 29 7F
+wait 800

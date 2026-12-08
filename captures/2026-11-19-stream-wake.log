@@ -1,0 +1,90 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] ==== A: listen only, nothing sent
+[    5.005] ==== B: preset number request (0x14)
+[    5.005] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    5.008] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   10.007] ==== C: disconnect (0x42)
+[   10.007] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   10.009] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[   15.009] ==== D: preset name request (0x0F) after disconnect
+[   15.010] > sx 0x0F F0 00 01 74 03 0F 09 F7
+[   15.013] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[   19.014] ==== E: disconnect, then scene query (0x29 7F)
+[   19.014] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   19.016] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[   22.018] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   22.020] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   26.020] ==== F: disconnect, then block list (0x0E)
+[   26.021] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   26.023] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[   29.025] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   29.029] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[   29.029] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   33.027] ==== G: disconnect, then firmware (0x08)
+[   33.028] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   33.030] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[   36.033] > sx 0x08 F0 00 01 74 03 08 0E F7
+[   36.035] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[   36.247] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   36.345] < beat
+[   36.667] < beat  (+322 ms)
+[   36.745] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   36.990] < beat  (+322 ms)
+[   37.245] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   37.312] < beat  (+322 ms)
+[   37.635] < beat  (+322 ms)
+[   37.745] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   37.958] < beat  (+322 ms)
+[   38.246] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   38.280] < beat  (+322 ms)
+[   38.603] < beat  (+322 ms)
+[   38.746] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   38.926] < beat  (+322 ms)
+[   38.926] < tempo ~186.3 BPM (from 8 beats)
+[   39.245] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   39.249] < beat  (+323 ms)
+[   39.571] < beat  (+322 ms)
+[   39.747] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   39.894] < beat  (+322 ms)
+[   40.038] ==== H: disconnect, then looper status off (0x23 00)
+[   40.038] > sx 0x42 F0 00 01 74 03 42 44 F7
+[   40.040] < RESPONSE to 0x42: code 0 (OK)
+               F0 00 01 74 03 64 42 00 20 F7
+[   43.041] > sx 0x23 F0 00 01 74 03 23 00 25 F7
+[   43.043] < RESPONSE to 0x23: code 0 (OK)
+               F0 00 01 74 03 64 23 00 41 F7
+[   47.046] ==== I: end
+---- message counts ----
+  blocks               1
+  firmware             1
+  looper               8
+  multipurpose         6
+  preset name          1
+  preset number        1
+  scene                2
+  tempo beat           12

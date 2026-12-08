@@ -1,0 +1,1185 @@
+# Replays the 13:40 knob edits that hung the Axe: Drive 1 param writes, each followed by a 0x2A read, ~200 ms apart.
+# Ends by reloading 273 (discards the edits). Run with the Axe on preset 273.
+sx 08
+wait 300
+sx 01 05 01
+wait 600
+mark round 1
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark round 2
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark round 3
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark round 4
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark round 5
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark round 6
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 59 47 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 68 4C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 77 51 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 06 57 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 15 5C 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 24 61 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 33 66 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 42 6B 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 51 70 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 60 75 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 6F 7A 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 02 00 7E 7F 03 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 0C 1B 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 1B 20 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 2A 25 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 39 2A 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 48 2F 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 57 34 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 66 39 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 75 3E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 04 44 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 13 49 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 22 4E 01 01
+wait 20
+sx 2A
+wait 180
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 180
+sx 14
+wait 300
+mark restore
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 2A
+wait 300
+sx 14
+wait 400

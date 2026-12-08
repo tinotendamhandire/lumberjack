@@ -1,0 +1,81 @@
+# Probes for the controller firmware draft (19 Nov). Axe-Edit closed. Restores preset 273 / scene 1 at the end.
+mark connect + looper notifications on
+sx 08
+wait 300
+sx 23 01
+wait 300
+mark single preset name? 0x15 with an index (preset 5, then 273)
+sx 15 00 05
+wait 400
+sx 15 02 11
+wait 400
+mark bypass via param 255: Drive 1 (05 01) value 0, read blocks
+sx 02 05 01 7F 01 00 00 00 01
+wait 300
+sx 0E
+wait 300
+mark bypass via param 255: Drive 1 value 1, read blocks
+sx 02 05 01 7F 01 01 00 00 01
+wait 300
+sx 0E
+wait 300
+mark X/Y: Drive 1 to Y then X
+sx 11 05 01 01
+wait 300
+sx 11 05 01 00
+wait 300
+mark tap tempo CC14, 4 taps at 500 ms, then read tempo (0x2F)
+raw B0 0E 7F
+wait 500
+raw B0 0E 7F
+wait 500
+raw B0 0E 7F
+wait 500
+raw B0 0E 7F
+wait 600
+sx 2F
+wait 300
+mark looper CC28 (record?)
+raw B0 1C 7F
+wait 1200
+mark looper CC29 (play?)
+raw B0 1D 7F
+wait 1200
+mark looper CC31 (overdub?)
+raw B0 1F 7F
+wait 1200
+mark looper CC29 again (play/stop?)
+raw B0 1D 7F
+wait 1200
+mark looper CC121 (undo?)
+raw B0 79 7F
+wait 1200
+mark looper CC30 (once?) and CC32 (reverse?) CC120 (half?)
+raw B0 1E 7F
+wait 1200
+raw B0 20 7F
+wait 1200
+raw B0 78 7F
+wait 1200
+mark looper: stop via CC29 if playing, undo again
+raw B0 1D 7F
+wait 800
+raw B0 79 7F
+wait 800
+mark param read of one param: Drive 1 param 1 (get)
+sx 02 05 01 01 00 00 00 00 00
+wait 300
+mark restore
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 14
+sx 0E
+sx 2F
+sx 2A
+wait 400
+sx 23 00
+wait 200
+sx 42
+wait 200

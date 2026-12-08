@@ -1,0 +1,12 @@
+# Restore: reload preset 273 (discards unsaved edits), scene 1, check edited flag, then disconnect.
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 14
+sx 29 7F
+sx 0E
+sx 2A
+wait 300
+sx 42
+wait 200

@@ -1,0 +1,1948 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Sending hello requests. Close Axe-Edit first so the two don't talk over each other.
+[    0.000] > firmware version     F0 00 01 74 03 08 0E F7
+[    0.002] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[    0.025] > looper status on     F0 00 01 74 03 23 01 24 F7
+[    0.027] < RESPONSE to 0x23: code 0 (OK)
+               F0 00 01 74 03 64 23 00 41 F7
+[    0.050] > preset number        F0 00 01 74 03 14 12 F7
+[    0.053] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    0.074] > preset name          F0 00 01 74 03 0F 09 F7
+[    0.078] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[    0.095] > preset blocks        F0 00 01 74 03 0E 08 F7
+[    0.099] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[    0.099] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.099] = all of number, name, blocks, scene in 46 ms after the preset number arrived
+[    0.118] > current scene        F0 00 01 74 03 29 7F 50 F7
+[    0.120] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+Press Enter to quit.
+[    0.140] > preset name          F0 00 01 74 03 0F 09 F7
+[    0.143] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[    0.165] > preset blocks        F0 00 01 74 03 0E 08 F7
+[    0.169] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[    0.169] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.187] > current scene        F0 00 01 74 03 29 7F 50 F7
+[    0.189] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    0.288] < beat
+[    0.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    0.611] < beat  (+322 ms)
+[    0.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    0.934] < beat  (+322 ms)
+[    1.256] < beat  (+322 ms)
+[    1.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.579] < beat  (+322 ms)
+[    1.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.902] < beat  (+322 ms)
+[    2.225] < beat  (+322 ms)
+[    2.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.547] < beat  (+322 ms)
+[    2.870] < beat  (+322 ms)
+[    2.870] < tempo ~186.3 BPM (from 8 beats)
+[    2.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.194] < beat  (+324 ms)
+[    3.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.515] < beat  (+320 ms)
+[    3.838] < beat  (+322 ms)
+[    3.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.161] < beat  (+322 ms)
+[    4.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.483] < beat  (+322 ms)
+[    4.806] < beat  (+322 ms)
+[    4.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.129] < beat  (+322 ms)
+[    5.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    5.451] < beat  (+322 ms)
+[    5.451] < tempo ~186.3 BPM (from 8 beats)
+[    5.774] < beat  (+323 ms)
+[    5.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.098] < beat  (+323 ms)
+[    6.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    6.419] < beat  (+321 ms)
+[    6.742] < beat  (+322 ms)
+[    6.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    7.065] < beat  (+322 ms)
+[    7.387] < beat  (+322 ms)
+[    7.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    7.710] < beat  (+322 ms)
+[    7.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.033] < beat  (+322 ms)
+[    8.033] < tempo ~186.3 BPM (from 8 beats)
+[    8.355] < beat  (+322 ms)
+[    8.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    8.678] < beat  (+322 ms)
+[    8.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.001] < beat  (+323 ms)
+[    9.326] < beat  (+325 ms)
+[    9.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.646] < beat  (+319 ms)
+[    9.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    9.969] < beat  (+322 ms)
+[   10.291] < beat  (+322 ms)
+[   10.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.614] < beat  (+322 ms)
+[   10.614] < tempo ~186.3 BPM (from 8 beats)
+[   10.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   10.937] < beat  (+322 ms)
+[   11.260] < beat  (+322 ms)
+[   11.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.582] < beat  (+322 ms)
+[   11.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   11.905] < beat  (+322 ms)
+[   12.228] < beat  (+322 ms)
+[   12.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   12.550] < beat  (+322 ms)
+[   12.873] < beat  (+322 ms)
+[   12.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   13.196] < beat  (+322 ms)
+[   13.196] < tempo ~186.3 BPM (from 8 beats)
+[   13.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   13.518] < beat  (+322 ms)
+[   13.841] < beat  (+322 ms)
+[   13.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.164] < beat  (+322 ms)
+[   14.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   14.486] < beat  (+322 ms)
+[   14.809] < beat  (+322 ms)
+[   14.896] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.133] < beat  (+324 ms)
+[   15.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   15.454] < beat  (+321 ms)
+[   15.777] < beat  (+322 ms)
+[   15.777] < tempo ~186.3 BPM (from 8 beats)
+[   15.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.100] < beat  (+322 ms)
+[   16.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   16.422] < beat  (+322 ms)
+[   16.745] < beat  (+322 ms)
+[   16.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.068] < beat  (+322 ms)
+[   17.390] < beat  (+322 ms)
+[   17.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   17.713] < beat  (+322 ms)
+[   17.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   18.036] < beat  (+323 ms)
+[   18.359] < beat  (+322 ms)
+[   18.359] < tempo ~186.3 BPM (from 8 beats)
+[   18.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   18.681] < beat  (+322 ms)
+[   18.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   19.004] < beat  (+322 ms)
+[   19.327] < beat  (+322 ms)
+[   19.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   19.649] < beat  (+322 ms)
+[   19.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   19.972] < beat  (+322 ms)
+[   20.295] < beat  (+322 ms)
+[   20.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   20.617] < beat  (+322 ms)
+[   20.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   20.940] < beat  (+322 ms)
+[   20.940] < tempo ~186.3 BPM (from 8 beats)
+[   21.263] < beat  (+322 ms)
+[   21.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   21.585] < beat  (+322 ms)
+[   21.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   21.908] < beat  (+322 ms)
+[   22.231] < beat  (+322 ms)
+[   22.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   22.553] < beat  (+322 ms)
+[   22.876] < beat  (+322 ms)
+[   22.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   23.199] < beat  (+322 ms)
+[   23.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   23.521] < beat  (+322 ms)
+[   23.521] < tempo ~186.3 BPM (from 8 beats)
+[   23.844] < beat  (+322 ms)
+[   23.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   24.168] < beat  (+324 ms)
+[   24.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   24.489] < beat  (+320 ms)
+[   24.812] < beat  (+322 ms)
+[   24.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   25.135] < beat  (+322 ms)
+[   25.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   25.457] < beat  (+322 ms)
+[   25.780] < beat  (+322 ms)
+[   25.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   26.103] < beat  (+322 ms)
+[   26.103] < tempo ~186.3 BPM (from 8 beats)
+[   26.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   26.425] < beat  (+322 ms)
+[   26.748] < beat  (+322 ms)
+[   26.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   27.072] < beat  (+323 ms)
+[   27.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   27.394] < beat  (+321 ms)
+[   27.716] < beat  (+322 ms)
+[   27.896] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   28.039] < beat  (+322 ms)
+[   28.361] < beat  (+322 ms)
+[   28.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   28.684] < beat  (+322 ms)
+[   28.684] < tempo ~186.3 BPM (from 8 beats)
+[   28.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   29.007] < beat  (+322 ms)
+[   29.330] < beat  (+322 ms)
+[   29.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   29.652] < beat  (+322 ms)
+[   29.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   29.975] < beat  (+323 ms)
+[   30.298] < beat  (+322 ms)
+[   30.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   30.620] < beat  (+322 ms)
+[   30.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   30.943] < beat  (+322 ms)
+[   31.266] < beat  (+322 ms)
+[   31.266] < tempo ~186.3 BPM (from 8 beats)
+[   31.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   31.588] < beat  (+322 ms)
+[   31.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   31.911] < beat  (+322 ms)
+[   32.234] < beat  (+322 ms)
+[   32.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   32.556] < beat  (+322 ms)
+[   32.879] < beat  (+322 ms)
+[   32.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   33.202] < beat  (+322 ms)
+[   33.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   33.525] < beat  (+323 ms)
+[   33.847] < beat  (+321 ms)
+[   33.847] < tempo ~186.3 BPM (from 8 beats)
+[   33.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   34.170] < beat  (+322 ms)
+[   34.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   34.492] < beat  (+322 ms)
+[   34.815] < beat  (+322 ms)
+[   34.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   35.138] < beat  (+322 ms)
+[   35.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   35.460] < beat  (+322 ms)
+[   35.783] < beat  (+322 ms)
+[   35.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   36.107] < beat  (+324 ms)
+[   36.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   36.429] < beat  (+321 ms)
+[   36.429] < tempo ~186.3 BPM (from 8 beats)
+[   36.751] < beat  (+322 ms)
+[   36.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   37.074] < beat  (+322 ms)
+[   37.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   37.397] < beat  (+322 ms)
+[   37.719] < beat  (+322 ms)
+[   37.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   38.042] < beat  (+322 ms)
+[   38.365] < beat  (+322 ms)
+[   38.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   38.687] < beat  (+322 ms)
+[   38.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   39.011] < beat  (+323 ms)
+[   39.011] < tempo ~186.3 BPM (from 8 beats)
+[   39.333] < beat  (+321 ms)
+[   39.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   39.655] < beat  (+322 ms)
+[   39.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   39.978] < beat  (+322 ms)
+[   40.301] < beat  (+322 ms)
+[   40.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   40.623] < beat  (+322 ms)
+[   40.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   40.946] < beat  (+322 ms)
+[   41.269] < beat  (+322 ms)
+[   41.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   41.591] < beat  (+322 ms)
+[   41.591] < tempo ~186.4 BPM (from 8 beats)
+[   41.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   41.914] < beat  (+322 ms)
+[   42.237] < beat  (+322 ms)
+[   42.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   42.559] < beat  (+322 ms)
+[   42.882] < beat  (+322 ms)
+[   42.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   43.205] < beat  (+322 ms)
+[   43.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   43.527] < beat  (+322 ms)
+[   43.850] < beat  (+322 ms)
+[   43.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   44.173] < beat  (+322 ms)
+[   44.173] < tempo ~186.3 BPM (from 8 beats)
+[   44.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   44.496] < beat  (+322 ms)
+[   44.818] < beat  (+322 ms)
+[   44.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   45.141] < beat  (+322 ms)
+[   45.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   45.464] < beat  (+322 ms)
+[   45.786] < beat  (+322 ms)
+[   45.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   46.109] < beat  (+322 ms)
+[   46.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   46.432] < beat  (+322 ms)
+[   46.754] < beat  (+322 ms)
+[   46.754] < tempo ~186.3 BPM (from 8 beats)
+[   46.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   47.077] < beat  (+322 ms)
+[   47.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   47.400] < beat  (+322 ms)
+[   47.722] < beat  (+322 ms)
+[   47.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   48.046] < beat  (+323 ms)
+[   48.368] < beat  (+321 ms)
+[   48.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   48.690] < beat  (+322 ms)
+[   48.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   49.013] < beat  (+322 ms)
+[   49.336] < beat  (+322 ms)
+[   49.336] < tempo ~186.3 BPM (from 8 beats)
+[   49.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   49.658] < beat  (+322 ms)
+[   49.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   49.981] < beat  (+322 ms)
+[   50.304] < beat  (+322 ms)
+[   50.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   50.626] < beat  (+322 ms)
+[   50.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   50.949] < beat  (+322 ms)
+[   51.272] < beat  (+322 ms)
+[   51.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   51.594] < beat  (+322 ms)
+[   51.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   51.917] < beat  (+322 ms)
+[   51.917] < tempo ~186.3 BPM (from 8 beats)
+[   52.240] < beat  (+322 ms)
+[   52.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   52.562] < beat  (+322 ms)
+[   52.885] < beat  (+322 ms)
+[   52.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   53.208] < beat  (+322 ms)
+[   53.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   53.531] < beat  (+322 ms)
+[   53.853] < beat  (+322 ms)
+[   53.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   54.178] < beat  (+324 ms)
+[   54.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   54.499] < beat  (+320 ms)
+[   54.499] < tempo ~186.3 BPM (from 8 beats)
+[   54.821] < beat  (+322 ms)
+[   54.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   55.144] < beat  (+322 ms)
+[   55.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   55.467] < beat  (+322 ms)
+[   55.789] < beat  (+322 ms)
+[   55.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   56.112] < beat  (+322 ms)
+[   56.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   56.435] < beat  (+322 ms)
+[   56.757] < beat  (+322 ms)
+[   56.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   57.081] < beat  (+323 ms)
+[   57.081] < tempo ~186.3 BPM (from 8 beats)
+[   57.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   57.403] < beat  (+321 ms)
+[   57.727] < beat  (+324 ms)
+[   57.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   58.048] < beat  (+321 ms)
+[   58.371] < beat  (+322 ms)
+[   58.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   58.693] < beat  (+322 ms)
+[   58.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   59.016] < beat  (+322 ms)
+[   59.339] < beat  (+322 ms)
+[   59.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   59.661] < beat  (+322 ms)
+[   59.662] < tempo ~186.3 BPM (from 8 beats)
+[   59.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   59.985] < beat  (+323 ms)
+[   60.307] < beat  (+322 ms)
+[   60.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   60.630] < beat  (+322 ms)
+[   60.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   60.952] < beat  (+322 ms)
+[   61.275] < beat  (+322 ms)
+[   61.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   61.598] < beat  (+322 ms)
+[   61.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   61.920] < beat  (+322 ms)
+[   62.243] < beat  (+322 ms)
+[   62.243] < tempo ~186.3 BPM (from 8 beats)
+[   62.392] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   62.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   62.393] > preset name          F0 00 01 74 03 0F 09 F7
+[   62.396] < PRESET NAME "Dripping Wet" (12 chars)
+               F0 00 01 74 03 0F 44 72 69 70 70 69 6E 67 20 57 65 74 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 50 F7
+[   62.414] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   62.418] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[   62.418] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   62.418] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[   62.437] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   62.439] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   62.772] < beat  (+529 ms)
+[   62.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   63.272] < beat  (+500 ms)
+[   63.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   63.772] < beat  (+499 ms)
+[   63.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   64.272] < beat  (+500 ms)
+[   64.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   64.772] < beat  (+500 ms)
+[   64.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   65.272] < beat  (+500 ms)
+[   65.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   65.772] < beat  (+499 ms)
+[   65.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   66.272] < beat  (+500 ms)
+[   66.272] < tempo ~119.2 BPM (from 8 beats)
+[   66.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   66.772] < beat  (+500 ms)
+[   66.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   67.272] < beat  (+500 ms)
+[   67.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   67.772] < beat  (+500 ms)
+[   67.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   68.272] < beat  (+500 ms)
+[   68.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   68.773] < beat  (+500 ms)
+[   68.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   69.273] < beat  (+499 ms)
+[   69.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   69.773] < beat  (+499 ms)
+[   69.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   70.273] < beat  (+500 ms)
+[   70.273] < tempo ~120.1 BPM (from 8 beats)
+[   70.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   70.773] < beat  (+499 ms)
+[   70.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   71.273] < beat  (+500 ms)
+[   71.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   71.773] < beat  (+500 ms)
+[   71.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   72.273] < beat  (+500 ms)
+[   72.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   72.773] < beat  (+500 ms)
+[   72.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   73.273] < beat  (+500 ms)
+[   73.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   73.773] < beat  (+500 ms)
+[   73.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   74.273] < beat  (+500 ms)
+[   74.273] < tempo ~120.0 BPM (from 8 beats)
+[   74.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   74.869] < beat  (+596 ms)
+[   74.893] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[   74.893] > preset name          F0 00 01 74 03 0F 09 F7
+[   74.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   74.896] < PRESET NAME "Simple Plexi Rig" (16 chars)
+               F0 00 01 74 03 0F 53 69 6D 70 6C 65 20 50 6C 65 78 69 20 52 69 67 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 33 F7
+[   74.915] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   74.919] < BLOCKS 5 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 62 30 2B 78 03 26 51 73 06 F7
+[   74.919] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   74.919] = all of number, name, blocks, scene in 26 ms after the preset number arrived
+[   74.938] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   74.940] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   75.305] < beat  (+435 ms)
+[   75.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   75.805] < beat  (+500 ms)
+[   75.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   76.305] < beat  (+500 ms)
+[   76.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   76.805] < beat  (+500 ms)
+[   76.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   77.305] < beat  (+499 ms)
+[   77.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   77.805] < beat  (+500 ms)
+[   77.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   78.305] < beat  (+500 ms)
+[   78.305] < tempo ~119.1 BPM (from 8 beats)
+[   78.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   78.805] < beat  (+499 ms)
+[   78.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   79.305] < beat  (+500 ms)
+[   79.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   79.805] < beat  (+500 ms)
+[   79.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   80.305] < beat  (+500 ms)
+[   80.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   80.806] < beat  (+500 ms)
+[   80.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   81.305] < beat  (+499 ms)
+[   81.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   81.805] < beat  (+500 ms)
+[   81.987] < PRESET NUMBER 276
+               F0 00 01 74 03 14 02 14 04 F7
+[   81.988] > preset name          F0 00 01 74 03 0F 09 F7
+[   81.988] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   81.992] < PRESET NAME "Get Down Syndrome" (17 chars)
+               F0 00 01 74 03 0F 47 65 74 20 44 6F 77 6E 20 53 79 6E 64 72 6F 6D 65 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 78 F7
+[   82.013] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   82.017] < BLOCKS 8 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+    [off] Rotary Speaker 1       id 120  X  bypass CC  86  X/Y CC 118
+    [ON ] Wah 1                  id 124  X  bypass CC  97  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 62 30 2B 78 02 66 7C 3F 78 03 26 51 73 06 02 2C 59 43 07 03 42 05 64 07 F7
+[   82.017] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   82.017] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[   82.034] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   82.036] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   82.334] < beat  (+528 ms)
+[   82.334] < tempo ~119.2 BPM (from 8 beats)
+[   82.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   82.834] < beat  (+500 ms)
+[   82.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   83.334] < beat  (+500 ms)
+[   83.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   83.834] < beat  (+500 ms)
+[   83.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   84.336] < beat  (+502 ms)
+[   84.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   84.834] < beat  (+497 ms)
+[   84.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   85.334] < beat  (+500 ms)
+[   85.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   85.834] < beat  (+500 ms)
+[   85.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   86.334] < beat  (+500 ms)
+[   86.334] < tempo ~120.0 BPM (from 8 beats)
+[   86.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   86.834] < beat  (+500 ms)
+[   86.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   87.334] < beat  (+500 ms)
+[   87.499] < PRESET NUMBER 277
+               F0 00 01 74 03 14 02 15 05 F7
+[   87.499] > preset name          F0 00 01 74 03 0F 09 F7
+[   87.499] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   87.503] < PRESET NAME "Comp Clean" (10 chars)
+               F0 00 01 74 03 0F 43 6F 6D 70 20 43 6C 65 61 6E 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 5D F7
+[   87.521] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   87.525] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 56 7C 27 06 03 5E 28 03 07 03 26 51 73 06 F7
+[   87.525] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   87.525] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[   87.545] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   87.547] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   87.862] < beat  (+527 ms)
+[   87.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   88.362] < beat  (+500 ms)
+[   88.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   88.862] < beat  (+499 ms)
+[   88.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   89.362] < beat  (+500 ms)
+[   89.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   89.862] < beat  (+500 ms)
+[   89.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   90.362] < beat  (+500 ms)
+[   90.362] < tempo ~119.2 BPM (from 8 beats)
+[   90.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   90.862] < beat  (+500 ms)
+[   90.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   91.362] < beat  (+500 ms)
+[   91.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   91.862] < beat  (+499 ms)
+[   91.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   92.362] < beat  (+500 ms)
+[   92.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   92.862] < beat  (+499 ms)
+[   92.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   93.362] < beat  (+500 ms)
+[   93.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   93.862] < beat  (+500 ms)
+[   93.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   94.362] < beat  (+500 ms)
+[   94.363] < tempo ~120.1 BPM (from 8 beats)
+[   94.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   94.862] < beat  (+500 ms)
+[   94.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   95.362] < beat  (+500 ms)
+[   95.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   95.936] < beat  (+573 ms)
+[   95.936] < PRESET NUMBER 287
+               F0 00 01 74 03 14 02 1F 0F F7
+[   95.936] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   95.936] > preset name          F0 00 01 74 03 0F 09 F7
+[   95.940] < PRESET NAME "Syncopated" (10 chars)
+               F0 00 01 74 03 0F 53 79 6E 63 6F 70 61 74 65 64 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 25 F7
+[   95.961] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   95.966] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Multi Delay 1          id 114  X  bypass CC  69  X/Y CC  - 
+    [ON ] Pitch 1                id 130  X  bypass CC  77  X/Y CC 114
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 03 0A 7D 17 07 03 1A 49 13 78 03 26 51 73 06 F7
+[   95.967] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   95.967] = all of number, name, blocks, scene in 30 ms after the preset number arrived
+[   95.983] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   95.985] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   96.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   96.393] < beat  (+457 ms)
+[   96.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   96.893] < beat  (+500 ms)
+[   97.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   97.394] < beat  (+500 ms)
+[   97.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   97.894] < beat  (+499 ms)
+[   98.392] < PRESET NUMBER 277
+               F0 00 01 74 03 14 02 15 05 F7
+[   98.392] > preset name          F0 00 01 74 03 0F 09 F7
+[   98.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   98.396] < PRESET NAME "Comp Clean" (10 chars)
+               F0 00 01 74 03 0F 43 6F 6D 70 20 43 6C 65 61 6E 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 5D F7
+[   98.415] > preset blocks        F0 00 01 74 03 0E 08 F7
+[   98.419] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 56 7C 27 06 03 5E 28 03 07 03 26 51 73 06 F7
+[   98.419] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   98.419] = all of number, name, blocks, scene in 26 ms after the preset number arrived
+[   98.421] < beat  (+527 ms)
+[   98.421] < tempo ~118.3 BPM (from 8 beats)
+[   98.439] > current scene        F0 00 01 74 03 29 7F 50 F7
+[   98.441] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   98.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   98.921] < beat  (+499 ms)
+[   99.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   99.421] < beat  (+500 ms)
+[   99.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[   99.921] < beat  (+499 ms)
+[  100.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  100.421] < beat  (+499 ms)
+[  100.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  100.921] < beat  (+500 ms)
+[  101.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  101.421] < beat  (+500 ms)
+[  101.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  101.921] < beat  (+499 ms)
+[  102.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  102.421] < beat  (+499 ms)
+[  102.421] < tempo ~120.2 BPM (from 8 beats)
+[  102.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  102.921] < beat  (+500 ms)
+[  103.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  103.421] < beat  (+500 ms)
+[  103.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  103.921] < beat  (+499 ms)
+[  104.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  104.421] < beat  (+500 ms)
+[  104.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  104.921] < beat  (+500 ms)
+[  105.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  105.422] < beat  (+500 ms)
+[  105.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  105.922] < beat  (+500 ms)
+[  106.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  106.422] < beat  (+499 ms)
+[  106.422] < tempo ~120.1 BPM (from 8 beats)
+[  106.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  106.922] < beat  (+500 ms)
+[  107.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  107.422] < beat  (+500 ms)
+[  107.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  107.922] < beat  (+499 ms)
+[  108.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  108.422] < beat  (+500 ms)
+[  108.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  108.922] < beat  (+500 ms)
+[  109.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  109.422] < beat  (+499 ms)
+[  109.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  109.922] < beat  (+500 ms)
+[  110.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  110.422] < beat  (+499 ms)
+[  110.422] < tempo ~120.1 BPM (from 8 beats)
+[  110.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  110.922] < beat  (+500 ms)
+[  111.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  111.422] < beat  (+499 ms)
+[  111.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  111.922] < beat  (+500 ms)
+[  112.504] < beat  (+581 ms)
+[  112.504] < PRESET NUMBER 287
+               F0 00 01 74 03 14 02 1F 0F F7
+[  112.504] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  112.505] > preset name          F0 00 01 74 03 0F 09 F7
+[  112.508] < PRESET NAME "Syncopated" (10 chars)
+               F0 00 01 74 03 0F 53 79 6E 63 6F 70 61 74 65 64 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 25 F7
+[  112.526] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  112.530] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Multi Delay 1          id 114  X  bypass CC  69  X/Y CC  - 
+    [ON ] Pitch 1                id 130  X  bypass CC  77  X/Y CC 114
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 03 0A 7D 17 07 03 1A 49 13 78 03 26 51 73 06 F7
+[  112.530] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  112.530] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[  112.551] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  112.552] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  112.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  112.953] < beat  (+448 ms)
+[  113.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  113.552] < beat  (+599 ms)
+[  113.892] < PRESET NUMBER 277
+               F0 00 01 74 03 14 02 15 05 F7
+[  113.893] > preset name          F0 00 01 74 03 0F 09 F7
+[  113.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  113.896] < PRESET NAME "Comp Clean" (10 chars)
+               F0 00 01 74 03 0F 43 6F 6D 70 20 43 6C 65 61 6E 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 5D F7
+[  113.917] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  113.921] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 56 7C 27 06 03 5E 28 03 07 03 26 51 73 06 F7
+[  113.921] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  113.921] = all of number, name, blocks, scene in 28 ms after the preset number arrived
+[  113.941] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  113.943] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  113.981] < beat  (+429 ms)
+[  114.394] < PRESET NUMBER 276
+               F0 00 01 74 03 14 02 14 04 F7
+[  114.394] > preset name          F0 00 01 74 03 0F 09 F7
+[  114.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  114.398] < PRESET NAME "Get Down Syndrome" (17 chars)
+               F0 00 01 74 03 0F 47 65 74 20 44 6F 77 6E 20 53 79 6E 64 72 6F 6D 65 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 78 F7
+[  114.418] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  114.422] < BLOCKS 8 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+    [off] Rotary Speaker 1       id 120  X  bypass CC  86  X/Y CC 118
+    [ON ] Wah 1                  id 124  X  bypass CC  97  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 62 30 2B 78 02 66 7C 3F 78 03 26 51 73 06 02 2C 59 43 07 03 42 05 64 07 F7
+[  114.423] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  114.423] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  114.440] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  114.443] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  114.509] < beat  (+528 ms)
+[  114.509] < tempo ~117.5 BPM (from 8 beats)
+[  114.895] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  115.009] < beat  (+499 ms)
+[  115.437] < PRESET NUMBER 277
+               F0 00 01 74 03 14 02 15 05 F7
+[  115.437] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  115.437] > preset name          F0 00 01 74 03 0F 09 F7
+[  115.442] < PRESET NAME "Comp Clean" (10 chars)
+               F0 00 01 74 03 0F 43 6F 6D 70 20 43 6C 65 61 6E 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 5D F7
+[  115.459] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  115.464] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 56 7C 27 06 03 5E 28 03 07 03 26 51 73 06 F7
+[  115.464] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  115.464] = all of number, name, blocks, scene in 26 ms after the preset number arrived
+[  115.480] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  115.482] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  115.537] < beat  (+527 ms)
+[  115.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  116.037] < beat  (+500 ms)
+[  116.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  116.537] < beat  (+500 ms)
+[  116.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  117.037] < beat  (+500 ms)
+[  117.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  117.537] < beat  (+500 ms)
+[  117.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  118.037] < beat  (+499 ms)
+[  118.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  118.537] < beat  (+500 ms)
+[  118.537] < tempo ~119.3 BPM (from 8 beats)
+[  118.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  119.037] < beat  (+500 ms)
+[  119.393] < PRESET NUMBER 276
+               F0 00 01 74 03 14 02 14 04 F7
+[  119.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  119.393] > preset name          F0 00 01 74 03 0F 09 F7
+[  119.397] < PRESET NAME "Get Down Syndrome" (17 chars)
+               F0 00 01 74 03 0F 47 65 74 20 44 6F 77 6E 20 53 79 6E 64 72 6F 6D 65 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 78 F7
+[  119.417] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  119.421] < BLOCKS 8 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+    [off] Rotary Speaker 1       id 120  X  bypass CC  86  X/Y CC 118
+    [ON ] Wah 1                  id 124  X  bypass CC  97  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 62 30 2B 78 02 66 7C 3F 78 03 26 51 73 06 02 2C 59 43 07 03 42 05 64 07 F7
+[  119.422] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  119.422] = all of number, name, blocks, scene in 28 ms after the preset number arrived
+[  119.442] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  119.444] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  119.566] < beat  (+528 ms)
+[  119.956] < PRESET NUMBER 275
+               F0 00 01 74 03 14 02 13 03 F7
+[  119.956] > preset name          F0 00 01 74 03 0F 09 F7
+[  119.957] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  119.960] < PRESET NAME "Simple Plexi Rig" (16 chars)
+               F0 00 01 74 03 0F 53 69 6D 70 6C 65 20 50 6C 65 78 69 20 52 69 67 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 33 F7
+[  119.981] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  119.984] < BLOCKS 5 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 62 30 2B 78 03 26 51 73 06 F7
+[  119.985] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  119.985] = all of number, name, blocks, scene in 28 ms after the preset number arrived
+[  120.003] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  120.005] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  120.098] < beat  (+531 ms)
+[  120.419] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[  120.419] < LOOPER stopped pos 127%
+[  120.419] > preset name          F0 00 01 74 03 0F 09 F7
+               F0 00 01 74 03 23 00 7F 5A F7
+[  120.424] < PRESET NAME "Dripping Wet" (12 chars)
+               F0 00 01 74 03 0F 44 72 69 70 70 69 6E 67 20 57 65 74 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 50 F7
+[  120.440] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  120.444] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[  120.444] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  120.444] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[  120.464] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  120.466] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  120.627] < beat  (+529 ms)
+[  120.894] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  120.895] > preset name          F0 00 01 74 03 0F 09 F7
+[  120.895] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  120.898] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  120.918] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  120.922] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  120.922] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  120.922] = all of number, name, blocks, scene in 27 ms after the preset number arrived
+[  120.942] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  120.944] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  120.969] < beat  (+342 ms)
+[  121.392] < PRESET NUMBER 272
+               F0 00 01 74 03 14 02 10 00 F7
+[  121.393] > preset name          F0 00 01 74 03 0F 09 F7
+[  121.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  121.396] < PRESET NAME "B Bass (B for bitches love my)" (30 chars)
+               F0 00 01 74 03 0F 42 20 42 61 73 73 20 28 42 20 66 6F 72 20 62 69 74 63 68 65 73 20 6C 6F 76 65 20 6D 79 29 20 00 16 F7
+[  121.415] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  121.418] < BLOCKS 3 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 F7
+[  121.418] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  121.418] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[  121.437] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  121.439] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  121.479] < beat  (+509 ms)
+[  121.902] < beat  (+423 ms)
+[  121.903] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  121.903] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  121.903] > preset name          F0 00 01 74 03 0F 09 F7
+[  121.907] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  121.927] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  121.932] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  121.932] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  121.932] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  121.951] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  121.953] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  122.144] < beat  (+241 ms)
+[  122.144] < tempo ~133.2 BPM (from 8 beats)
+[  122.412] < PRESET NUMBER 272
+               F0 00 01 74 03 14 02 10 00 F7
+[  122.412] > preset name          F0 00 01 74 03 0F 09 F7
+[  122.412] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  122.417] < PRESET NAME "B Bass (B for bitches love my)" (30 chars)
+               F0 00 01 74 03 0F 42 20 42 61 73 73 20 28 42 20 66 6F 72 20 62 69 74 63 68 65 73 20 6C 6F 76 65 20 6D 79 29 20 00 16 F7
+[  122.437] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  122.440] < BLOCKS 3 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 F7
+[  122.440] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  122.440] = all of number, name, blocks, scene in 27 ms after the preset number arrived
+[  122.462] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  122.464] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  122.654] < beat  (+509 ms)
+[  122.892] < PRESET NUMBER 271
+               F0 00 01 74 03 14 02 0F 1F F7
+[  122.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  122.893] > preset name          F0 00 01 74 03 0F 09 F7
+[  122.897] < PRESET NAME "Detune Plexi" (12 chars)
+               F0 00 01 74 03 0F 44 65 74 75 6E 65 20 50 6C 65 78 69 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 4A F7
+[  122.918] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  122.922] < BLOCKS 4 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [ON ] Pitch 1                id 130  X  bypass CC  77  X/Y CC 114
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 5E 28 03 07 03 1A 49 13 78 F7
+[  122.922] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  122.922] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  122.944] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  122.946] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  123.181] < beat  (+527 ms)
+[  123.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  123.681] < beat  (+500 ms)
+[  123.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  124.181] < beat  (+500 ms)
+[  124.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  124.681] < beat  (+499 ms)
+[  124.893] < PRESET NUMBER 272
+               F0 00 01 74 03 14 02 10 00 F7
+[  124.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  124.893] > preset name          F0 00 01 74 03 0F 09 F7
+[  124.898] < PRESET NAME "B Bass (B for bitches love my)" (30 chars)
+               F0 00 01 74 03 0F 42 20 42 61 73 73 20 28 42 20 66 6F 72 20 62 69 74 63 68 65 73 20 6C 6F 76 65 20 6D 79 29 20 00 16 F7
+[  124.914] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  124.917] < BLOCKS 3 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 F7
+[  124.917] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  124.917] = all of number, name, blocks, scene in 24 ms after the preset number arrived
+[  124.937] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  124.940] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  125.129] < beat  (+447 ms)
+[  125.356] < beat  (+226 ms)
+[  125.393] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  125.393] > preset name          F0 00 01 74 03 0F 09 F7
+[  125.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  125.397] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  125.418] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  125.422] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  125.422] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  125.422] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  125.442] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  125.444] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  125.679] < beat  (+323 ms)
+[  125.679] < tempo ~135.9 BPM (from 8 beats)
+[  125.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  126.001] < beat  (+321 ms)
+[  126.324] < beat  (+322 ms)
+[  126.396] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  126.646] < beat  (+322 ms)
+[  126.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  126.969] < beat  (+322 ms)
+[  127.292] < beat  (+322 ms)
+[  127.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  127.614] < beat  (+322 ms)
+[  127.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  127.937] < beat  (+322 ms)
+[  128.260] < beat  (+322 ms)
+[  128.260] < tempo ~186.4 BPM (from 8 beats)
+[  128.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  128.583] < beat  (+323 ms)
+[  128.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  128.905] < beat  (+322 ms)
+[  129.228] < beat  (+322 ms)
+[  129.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  129.550] < beat  (+322 ms)
+[  129.873] < beat  (+322 ms)
+[  129.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  130.196] < beat  (+322 ms)
+[  130.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  130.518] < beat  (+322 ms)
+[  130.841] < beat  (+322 ms)
+[  130.841] < tempo ~186.3 BPM (from 8 beats)
+[  130.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  131.164] < beat  (+322 ms)
+[  131.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  131.486] < beat  (+322 ms)
+[  131.809] < beat  (+322 ms)
+[  131.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  132.132] < beat  (+322 ms)
+[  132.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  132.455] < beat  (+322 ms)
+[  132.777] < beat  (+322 ms)
+[  132.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  133.100] < beat  (+322 ms)
+[  133.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  133.423] < beat  (+322 ms)
+[  133.423] < tempo ~186.3 BPM (from 8 beats)
+[  133.745] < beat  (+322 ms)
+[  133.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  134.068] < beat  (+322 ms)
+[  134.391] < beat  (+322 ms)
+[  134.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  134.715] < beat  (+324 ms)
+[  134.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  135.036] < beat  (+321 ms)
+[  135.359] < beat  (+322 ms)
+[  135.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  135.681] < beat  (+322 ms)
+[  135.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  136.004] < beat  (+322 ms)
+[  136.004] < tempo ~186.3 BPM (from 8 beats)
+[  136.327] < beat  (+322 ms)
+[  136.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  136.649] < beat  (+322 ms)
+[  136.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  136.972] < beat  (+322 ms)
+[  137.393] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[  137.393] > preset name          F0 00 01 74 03 0F 09 F7
+[  137.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  137.396] < PRESET NAME "Dripping Wet" (12 chars)
+               F0 00 01 74 03 0F 44 72 69 70 70 69 6E 67 20 57 65 74 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 50 F7
+[  137.416] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  137.421] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[  137.421] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  137.421] = all of number, name, blocks, scene in 28 ms after the preset number arrived
+[  137.441] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  137.443] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  137.501] < beat  (+529 ms)
+[  137.843] < beat  (+342 ms)
+[  137.893] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  137.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  137.894] > preset name          F0 00 01 74 03 0F 09 F7
+[  137.897] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  137.917] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  137.922] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  137.922] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  137.922] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  137.942] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  137.944] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  138.166] < beat  (+322 ms)
+[  138.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  138.490] < beat  (+324 ms)
+[  138.893] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[  138.893] > preset name          F0 00 01 74 03 0F 09 F7
+[  138.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  138.896] < PRESET NAME "Dripping Wet" (12 chars)
+               F0 00 01 74 03 0F 44 72 69 70 70 69 6E 67 20 57 65 74 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 50 F7
+[  138.918] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  138.922] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Chorus 1               id 116  X  bypass CC  41  X/Y CC 104
+    [ON ] Delay 1                id 112  X  bypass CC  47  X/Y CC 106
+    [off] Enhancer               id 135  X  bypass CC  51  X/Y CC  - 
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 52 20 23 07 03 5E 28 03 07 02 66 7C 3F 78 03 26 51 73 06 F7
+[  138.922] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  138.922] = all of number, name, blocks, scene in 29 ms after the preset number arrived
+[  138.942] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  138.944] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  139.018] < beat  (+527 ms)
+[  139.018] < tempo ~159.5 BPM (from 8 beats)
+[  139.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  139.518] < beat  (+500 ms)
+[  139.861] < beat  (+342 ms)
+[  139.893] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  139.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  139.893] > preset name          F0 00 01 74 03 0F 09 F7
+[  139.897] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  139.914] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  139.918] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  139.918] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  139.918] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[  139.938] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  139.940] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  140.183] < beat  (+322 ms)
+[  140.492] < PRESET NUMBER 272
+               F0 00 01 74 03 14 02 10 00 F7
+[  140.492] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  140.492] > preset name          F0 00 01 74 03 0F 09 F7
+[  140.496] < PRESET NAME "B Bass (B for bitches love my)" (30 chars)
+               F0 00 01 74 03 0F 42 20 42 61 73 73 20 28 42 20 66 6F 72 20 62 69 74 63 68 65 73 20 6C 6F 76 65 20 6D 79 29 20 00 16 F7
+[  140.514] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  140.517] < BLOCKS 3 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 56 7C 27 06 F7
+[  140.517] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  140.517] = all of number, name, blocks, scene in 25 ms after the preset number arrived
+[  140.538] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  140.540] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  140.693] < beat  (+509 ms)
+[  140.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  141.161] < beat  (+467 ms)
+[  141.373] < beat  (+211 ms)
+[  141.393] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[  141.393] > preset name          F0 00 01 74 03 0F 09 F7
+[  141.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  141.397] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[  141.418] > preset blocks        F0 00 01 74 03 0E 08 F7
+[  141.422] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[  141.422] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  141.422] = all of number, name, blocks, scene in 28 ms after the preset number arrived
+[  141.439] > current scene        F0 00 01 74 03 29 7F 50 F7
+[  141.441] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[  141.695] < beat  (+322 ms)
+[  141.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  142.018] < beat  (+322 ms)
+[  142.018] < tempo ~160.3 BPM (from 8 beats)
+[  142.341] < beat  (+322 ms)
+[  142.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  142.664] < beat  (+322 ms)
+[  142.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  142.986] < beat  (+322 ms)
+[  143.309] < beat  (+322 ms)
+[  143.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  143.631] < beat  (+322 ms)
+[  143.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  143.954] < beat  (+322 ms)
+[  144.277] < beat  (+322 ms)
+[  144.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  144.599] < beat  (+322 ms)
+[  144.599] < tempo ~186.3 BPM (from 8 beats)
+[  144.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  144.922] < beat  (+322 ms)
+[  145.245] < beat  (+322 ms)
+[  145.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  145.567] < beat  (+322 ms)
+[  145.890] < beat  (+322 ms)
+[  145.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  146.213] < beat  (+322 ms)
+[  146.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  146.536] < beat  (+322 ms)
+[  146.858] < beat  (+322 ms)
+[  146.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  147.181] < beat  (+322 ms)
+[  147.181] < tempo ~186.3 BPM (from 8 beats)
+[  147.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  147.504] < beat  (+322 ms)
+[  147.826] < beat  (+322 ms)
+[  147.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  148.149] < beat  (+322 ms)
+[  148.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  148.472] < beat  (+322 ms)
+[  148.796] < beat  (+324 ms)
+[  148.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  149.117] < beat  (+321 ms)
+[  149.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  149.440] < beat  (+322 ms)
+[  149.762] < beat  (+322 ms)
+[  149.762] < tempo ~186.3 BPM (from 8 beats)
+[  149.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  150.085] < beat  (+322 ms)
+[  150.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  150.408] < beat  (+322 ms)
+[  150.730] < beat  (+322 ms)
+[  150.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  151.054] < beat  (+324 ms)
+[  151.376] < beat  (+321 ms)
+[  151.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  151.699] < beat  (+323 ms)
+[  151.896] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  152.021] < beat  (+322 ms)
+[  152.344] < beat  (+322 ms)
+[  152.344] < tempo ~186.2 BPM (from 8 beats)
+[  152.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  152.667] < beat  (+322 ms)
+[  152.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  152.989] < beat  (+322 ms)
+[  153.312] < beat  (+322 ms)
+[  153.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  153.635] < beat  (+322 ms)
+[  153.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  153.957] < beat  (+322 ms)
+[  154.280] < beat  (+322 ms)
+[  154.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  154.603] < beat  (+322 ms)
+[  154.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  154.925] < beat  (+322 ms)
+[  154.925] < tempo ~186.3 BPM (from 8 beats)
+[  155.248] < beat  (+322 ms)
+[  155.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  155.571] < beat  (+322 ms)
+[  155.895] < beat  (+323 ms)
+[  155.895] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  156.216] < beat  (+321 ms)
+[  156.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  156.539] < beat  (+322 ms)
+[  156.861] < beat  (+322 ms)
+[  156.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  157.184] < beat  (+322 ms)
+[  157.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  157.507] < beat  (+322 ms)
+[  157.507] < tempo ~186.3 BPM (from 8 beats)
+[  157.831] < beat  (+324 ms)
+[  157.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  158.152] < beat  (+321 ms)
+[  158.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  158.475] < beat  (+322 ms)
+[  158.797] < beat  (+322 ms)
+[  158.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  159.120] < beat  (+322 ms)
+[  159.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  159.443] < beat  (+322 ms)
+[  159.766] < beat  (+322 ms)
+[  159.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  160.088] < beat  (+322 ms)
+[  160.088] < tempo ~186.3 BPM (from 8 beats)
+[  160.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  160.411] < beat  (+322 ms)
+[  160.735] < beat  (+323 ms)
+[  160.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  161.056] < beat  (+321 ms)
+[  161.379] < beat  (+322 ms)
+[  161.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  161.702] < beat  (+322 ms)
+[  161.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  162.024] < beat  (+322 ms)
+[  162.347] < beat  (+322 ms)
+[  162.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  162.670] < beat  (+322 ms)
+[  162.670] < tempo ~186.3 BPM (from 8 beats)
+[  162.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  162.992] < beat  (+322 ms)
+[  163.315] < beat  (+322 ms)
+[  163.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  163.638] < beat  (+323 ms)
+[  163.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  163.960] < beat  (+322 ms)
+[  164.283] < beat  (+322 ms)
+[  164.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  164.606] < beat  (+322 ms)
+[  164.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  164.928] < beat  (+322 ms)
+[  165.251] < beat  (+322 ms)
+[  165.251] < tempo ~186.3 BPM (from 8 beats)
+[  165.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  165.574] < beat  (+322 ms)
+[  165.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  165.896] < beat  (+322 ms)
+[  166.219] < beat  (+322 ms)
+[  166.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  166.542] < beat  (+322 ms)
+[  166.865] < beat  (+322 ms)
+[  166.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  167.187] < beat  (+322 ms)
+[  167.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  167.510] < beat  (+322 ms)
+[  167.833] < beat  (+322 ms)
+[  167.833] < tempo ~186.3 BPM (from 8 beats)
+[  167.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  168.155] < beat  (+322 ms)
+[  168.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  168.478] < beat  (+322 ms)
+[  168.801] < beat  (+322 ms)
+[  168.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  169.123] < beat  (+322 ms)
+[  169.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  169.446] < beat  (+322 ms)
+[  169.770] < beat  (+324 ms)
+[  169.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  170.091] < beat  (+321 ms)
+[  170.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  170.414] < beat  (+322 ms)
+[  170.414] < tempo ~186.3 BPM (from 8 beats)
+[  170.737] < beat  (+322 ms)
+[  170.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  171.059] < beat  (+322 ms)
+[  171.382] < beat  (+322 ms)
+[  171.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  171.705] < beat  (+323 ms)
+[  171.894] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  171.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  172.027] < beat  (+322 ms)
+[  172.350] < beat  (+322 ms)
+[  172.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  172.673] < beat  (+323 ms)
+[  172.893] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  172.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  172.995] < beat  (+322 ms)
+[  172.996] < tempo ~186.2 BPM (from 8 beats)
+[  173.318] < beat  (+322 ms)
+[  173.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  173.641] < beat  (+322 ms)
+[  173.893] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  173.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  173.963] < beat  (+322 ms)
+[  174.286] < beat  (+322 ms)
+[  174.393] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  174.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  174.609] < beat  (+322 ms)
+[  174.894] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  174.895] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  174.932] < beat  (+322 ms)
+[  175.255] < beat  (+323 ms)
+[  175.393] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  175.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  175.577] < beat  (+321 ms)
+[  175.577] < tempo ~186.3 BPM (from 8 beats)
+[  175.893] < FRONT PANEL CHANGE
+               F0 00 01 74 03 21 27 F7
+[  175.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  175.900] < beat  (+322 ms)
+[  176.222] < beat  (+322 ms)
+[  176.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  176.545] < beat  (+322 ms)
+[  176.868] < beat  (+322 ms)
+[  176.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  177.190] < beat  (+322 ms)
+[  177.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  177.513] < beat  (+322 ms)
+[  177.836] < beat  (+322 ms)
+[  177.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  178.158] < beat  (+322 ms)
+[  178.158] < tempo ~186.3 BPM (from 8 beats)
+[  178.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  178.481] < beat  (+322 ms)
+[  178.806] < beat  (+324 ms)
+[  178.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  179.126] < beat  (+320 ms)
+[  179.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  179.449] < beat  (+322 ms)
+[  179.772] < beat  (+322 ms)
+[  179.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  180.094] < beat  (+322 ms)
+[  180.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  180.417] < beat  (+322 ms)
+[  180.740] < beat  (+322 ms)
+[  180.740] < tempo ~186.3 BPM (from 8 beats)
+[  180.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  181.063] < beat  (+322 ms)
+[  181.385] < beat  (+322 ms)
+[  181.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  181.709] < beat  (+323 ms)
+[  181.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  182.031] < beat  (+321 ms)
+[  182.353] < beat  (+322 ms)
+[  182.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  182.676] < beat  (+322 ms)
+[  182.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  182.999] < beat  (+322 ms)
+[  183.321] < beat  (+322 ms)
+[  183.321] < tempo ~186.3 BPM (from 8 beats)
+[  183.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  183.644] < beat  (+322 ms)
+[  183.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  183.967] < beat  (+322 ms)
+[  184.289] < beat  (+322 ms)
+[  184.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  184.612] < beat  (+323 ms)
+[  184.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  184.935] < beat  (+322 ms)
+[  185.257] < beat  (+322 ms)
+[  185.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  185.580] < beat  (+322 ms)
+[  185.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  185.903] < beat  (+322 ms)
+[  185.903] < tempo ~186.3 BPM (from 8 beats)
+[  186.225] < beat  (+322 ms)
+[  186.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  186.548] < beat  (+322 ms)
+[  186.871] < beat  (+322 ms)
+[  186.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  187.194] < beat  (+322 ms)
+[  187.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  187.516] < beat  (+322 ms)
+[  187.839] < beat  (+322 ms)
+[  187.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  188.162] < beat  (+322 ms)
+[  188.394] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  188.484] < beat  (+322 ms)
+[  188.484] < tempo ~186.3 BPM (from 8 beats)
+[  188.807] < beat  (+322 ms)
+[  188.894] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  189.130] < beat  (+322 ms)
+[  189.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  189.452] < beat  (+322 ms)
+[  189.775] < beat  (+322 ms)
+[  189.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  190.098] < beat  (+322 ms)
+[  190.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  190.420] < beat  (+322 ms)
+[  190.744] < beat  (+323 ms)
+[  190.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  191.066] < beat  (+321 ms)
+[  191.066] < tempo ~186.3 BPM (from 8 beats)
+[  191.388] < beat  (+322 ms)
+[  191.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  191.711] < beat  (+322 ms)
+[  191.893] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  192.034] < beat  (+322 ms)
+[  192.356] < beat  (+322 ms)
+[  192.393] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  192.679] < beat  (+322 ms)
+[  192.892] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[  193.002] < beat  (+322 ms)
+[  193.324] < beat  (+322 ms)
+[  193.392] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+---- message counts ----
+  blocks               28
+  firmware             1
+  front panel change   7
+  looper               387
+  multipurpose         1
+  preset name          28
+  preset number        27
+  scene                56
+  tempo beat           528

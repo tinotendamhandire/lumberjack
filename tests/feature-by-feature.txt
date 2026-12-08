@@ -1,0 +1,323 @@
+# One feature at a time, with a ping (0x14) after each, to find what stops the Axe listening.
+sx 08
+wait 300
+mark TUNER on/off x5
+raw B0 0F 7F
+sx 38 00
+wait 700
+raw B0 0F 00
+wait 300
+raw B0 0F 7F
+sx 38 00
+wait 700
+raw B0 0F 00
+wait 300
+raw B0 0F 7F
+sx 38 00
+wait 700
+raw B0 0F 00
+wait 300
+raw B0 0F 7F
+sx 38 00
+wait 700
+raw B0 0F 00
+wait 300
+raw B0 0F 7F
+sx 38 00
+wait 700
+raw B0 0F 00
+wait 300
+mark ping after tuner
+sx 14
+wait 400
+mark KNOBS: amp param dump + 20 writes
+sx 01 6A 00
+wait 600
+sx 02 6A 00 01 00 20 1C 01 01
+wait 15
+sx 02 6A 00 01 00 4C 1E 01 01
+wait 15
+sx 02 6A 00 01 00 78 20 01 01
+wait 15
+sx 02 6A 00 01 00 24 23 01 01
+wait 15
+sx 02 6A 00 01 00 50 25 01 01
+wait 15
+sx 02 6A 00 01 00 7C 27 01 01
+wait 15
+sx 02 6A 00 01 00 28 2A 01 01
+wait 15
+sx 02 6A 00 01 00 54 2C 01 01
+wait 15
+sx 02 6A 00 01 00 00 2F 01 01
+wait 15
+sx 02 6A 00 01 00 2C 31 01 01
+wait 15
+sx 02 6A 00 01 00 58 33 01 01
+wait 15
+sx 02 6A 00 01 00 04 36 01 01
+wait 15
+sx 02 6A 00 01 00 30 38 01 01
+wait 15
+sx 02 6A 00 01 00 5C 3A 01 01
+wait 15
+sx 02 6A 00 01 00 08 3D 01 01
+wait 15
+sx 02 6A 00 01 00 34 3F 01 01
+wait 15
+sx 02 6A 00 01 00 60 41 01 01
+wait 15
+sx 02 6A 00 01 00 0C 44 01 01
+wait 15
+sx 02 6A 00 01 00 38 46 01 01
+wait 15
+sx 02 6A 00 01 00 64 48 01 01
+wait 15
+mark ping after knobs
+sx 14
+wait 400
+mark EXP: CC16/CC17 sweeps
+raw B0 10 00
+raw B0 11 7F
+wait 5
+raw B0 10 04
+raw B0 11 7B
+wait 5
+raw B0 10 08
+raw B0 11 77
+wait 5
+raw B0 10 0C
+raw B0 11 73
+wait 5
+raw B0 10 10
+raw B0 11 6F
+wait 5
+raw B0 10 14
+raw B0 11 6B
+wait 5
+raw B0 10 18
+raw B0 11 67
+wait 5
+raw B0 10 1C
+raw B0 11 63
+wait 5
+raw B0 10 20
+raw B0 11 5F
+wait 5
+raw B0 10 24
+raw B0 11 5B
+wait 5
+raw B0 10 28
+raw B0 11 57
+wait 5
+raw B0 10 2C
+raw B0 11 53
+wait 5
+raw B0 10 30
+raw B0 11 4F
+wait 5
+raw B0 10 34
+raw B0 11 4B
+wait 5
+raw B0 10 38
+raw B0 11 47
+wait 5
+raw B0 10 3C
+raw B0 11 43
+wait 5
+raw B0 10 40
+raw B0 11 3F
+wait 5
+raw B0 10 44
+raw B0 11 3B
+wait 5
+raw B0 10 48
+raw B0 11 37
+wait 5
+raw B0 10 4C
+raw B0 11 33
+wait 5
+raw B0 10 50
+raw B0 11 2F
+wait 5
+raw B0 10 54
+raw B0 11 2B
+wait 5
+raw B0 10 58
+raw B0 11 27
+wait 5
+raw B0 10 5C
+raw B0 11 23
+wait 5
+raw B0 10 60
+raw B0 11 1F
+wait 5
+raw B0 10 64
+raw B0 11 1B
+wait 5
+raw B0 10 68
+raw B0 11 17
+wait 5
+raw B0 10 6C
+raw B0 11 13
+wait 5
+raw B0 10 70
+raw B0 11 0F
+wait 5
+raw B0 10 74
+raw B0 11 0B
+wait 5
+raw B0 10 78
+raw B0 11 07
+wait 5
+raw B0 10 7C
+raw B0 11 03
+wait 5
+raw B0 10 7F
+raw B0 11 00
+wait 5
+raw B0 10 7B
+raw B0 11 04
+wait 5
+raw B0 10 77
+raw B0 11 08
+wait 5
+raw B0 10 73
+raw B0 11 0C
+wait 5
+raw B0 10 6F
+raw B0 11 10
+wait 5
+raw B0 10 6B
+raw B0 11 14
+wait 5
+raw B0 10 67
+raw B0 11 18
+wait 5
+raw B0 10 63
+raw B0 11 1C
+wait 5
+raw B0 10 5F
+raw B0 11 20
+wait 5
+raw B0 10 5B
+raw B0 11 24
+wait 5
+raw B0 10 57
+raw B0 11 28
+wait 5
+raw B0 10 53
+raw B0 11 2C
+wait 5
+raw B0 10 4F
+raw B0 11 30
+wait 5
+raw B0 10 4B
+raw B0 11 34
+wait 5
+raw B0 10 47
+raw B0 11 38
+wait 5
+raw B0 10 43
+raw B0 11 3C
+wait 5
+raw B0 10 3F
+raw B0 11 40
+wait 5
+raw B0 10 3B
+raw B0 11 44
+wait 5
+raw B0 10 37
+raw B0 11 48
+wait 5
+raw B0 10 33
+raw B0 11 4C
+wait 5
+raw B0 10 2F
+raw B0 11 50
+wait 5
+raw B0 10 2B
+raw B0 11 54
+wait 5
+raw B0 10 27
+raw B0 11 58
+wait 5
+raw B0 10 23
+raw B0 11 5C
+wait 5
+raw B0 10 1F
+raw B0 11 60
+wait 5
+raw B0 10 1B
+raw B0 11 64
+wait 5
+raw B0 10 17
+raw B0 11 68
+wait 5
+raw B0 10 13
+raw B0 11 6C
+wait 5
+raw B0 10 0F
+raw B0 11 70
+wait 5
+raw B0 10 0B
+raw B0 11 74
+wait 5
+raw B0 10 07
+raw B0 11 78
+wait 5
+raw B0 10 03
+raw B0 11 7C
+wait 5
+mark ping after exp
+sx 14
+wait 400
+mark TAP x8
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+raw B0 0E 7F
+wait 400
+mark ping after tap
+sx 14
+wait 400
+mark LOOPER CC28-31 + 121 presses
+raw B0 1C 7F
+raw B0 1C 00
+wait 300
+raw B0 1D 7F
+raw B0 1D 00
+wait 300
+raw B0 1F 7F
+raw B0 1F 00
+wait 300
+raw B0 1E 7F
+raw B0 1E 00
+wait 300
+raw B0 79 7F
+raw B0 79 00
+wait 300
+mark ping after looper
+sx 14
+wait 400
+mark restore
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 2A
+wait 300
+mark ping after restore
+sx 14
+wait 400

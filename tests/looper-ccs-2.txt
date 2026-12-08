@@ -1,0 +1,67 @@
+# Looper CCs as press+release (127 then 0), preset 21. Turns REV/HALF back off. Ends on 273 / scene 1.
+sx 08
+wait 200
+sx 3C 00 15
+wait 500
+sx 23 01
+wait 600
+mark clear REV and HALF (value 0)
+raw B0 20 00
+wait 700
+raw B0 78 00
+wait 700
+mark CC28 127,0 (record?)
+raw B0 1C 7F
+wait 60
+raw B0 1C 00
+wait 2000
+mark CC29 127,0 (play?)
+raw B0 1D 7F
+wait 60
+raw B0 1D 00
+wait 1500
+mark CC31 127,0 (overdub?)
+raw B0 1F 7F
+wait 60
+raw B0 1F 00
+wait 1500
+mark CC31 127,0 again
+raw B0 1F 7F
+wait 60
+raw B0 1F 00
+wait 1500
+mark CC29 127,0 (stop?)
+raw B0 1D 7F
+wait 60
+raw B0 1D 00
+wait 1500
+mark CC30 127,0 (once?)
+raw B0 1E 7F
+wait 60
+raw B0 1E 00
+wait 1500
+mark CC29 127,0 (stop?)
+raw B0 1D 7F
+wait 60
+raw B0 1D 00
+wait 1500
+mark CC121 127,0 (undo) x2
+raw B0 79 7F
+wait 60
+raw B0 79 00
+wait 1000
+raw B0 79 7F
+wait 60
+raw B0 79 00
+wait 1000
+mark restore
+sx 23 00
+wait 200
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 2A
+wait 200
+sx 42
+wait 200

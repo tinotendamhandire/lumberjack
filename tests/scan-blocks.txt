@@ -1,0 +1,1545 @@
+# Scan every preset's block list to find ones with a Looper block (no saving). Ends on 273 / scene 1.
+sx 3C 00 00
+wait 220
+sx 0E
+wait 120
+sx 3C 00 01
+wait 220
+sx 0E
+wait 120
+sx 3C 00 02
+wait 220
+sx 0E
+wait 120
+sx 3C 00 03
+wait 220
+sx 0E
+wait 120
+sx 3C 00 04
+wait 220
+sx 0E
+wait 120
+sx 3C 00 05
+wait 220
+sx 0E
+wait 120
+sx 3C 00 06
+wait 220
+sx 0E
+wait 120
+sx 3C 00 07
+wait 220
+sx 0E
+wait 120
+sx 3C 00 08
+wait 220
+sx 0E
+wait 120
+sx 3C 00 09
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 0F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 10
+wait 220
+sx 0E
+wait 120
+sx 3C 00 11
+wait 220
+sx 0E
+wait 120
+sx 3C 00 12
+wait 220
+sx 0E
+wait 120
+sx 3C 00 13
+wait 220
+sx 0E
+wait 120
+sx 3C 00 14
+wait 220
+sx 0E
+wait 120
+sx 3C 00 15
+wait 220
+sx 0E
+wait 120
+sx 3C 00 16
+wait 220
+sx 0E
+wait 120
+sx 3C 00 17
+wait 220
+sx 0E
+wait 120
+sx 3C 00 18
+wait 220
+sx 0E
+wait 120
+sx 3C 00 19
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 1F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 20
+wait 220
+sx 0E
+wait 120
+sx 3C 00 21
+wait 220
+sx 0E
+wait 120
+sx 3C 00 22
+wait 220
+sx 0E
+wait 120
+sx 3C 00 23
+wait 220
+sx 0E
+wait 120
+sx 3C 00 24
+wait 220
+sx 0E
+wait 120
+sx 3C 00 25
+wait 220
+sx 0E
+wait 120
+sx 3C 00 26
+wait 220
+sx 0E
+wait 120
+sx 3C 00 27
+wait 220
+sx 0E
+wait 120
+sx 3C 00 28
+wait 220
+sx 0E
+wait 120
+sx 3C 00 29
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 2F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 30
+wait 220
+sx 0E
+wait 120
+sx 3C 00 31
+wait 220
+sx 0E
+wait 120
+sx 3C 00 32
+wait 220
+sx 0E
+wait 120
+sx 3C 00 33
+wait 220
+sx 0E
+wait 120
+sx 3C 00 34
+wait 220
+sx 0E
+wait 120
+sx 3C 00 35
+wait 220
+sx 0E
+wait 120
+sx 3C 00 36
+wait 220
+sx 0E
+wait 120
+sx 3C 00 37
+wait 220
+sx 0E
+wait 120
+sx 3C 00 38
+wait 220
+sx 0E
+wait 120
+sx 3C 00 39
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 3F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 40
+wait 220
+sx 0E
+wait 120
+sx 3C 00 41
+wait 220
+sx 0E
+wait 120
+sx 3C 00 42
+wait 220
+sx 0E
+wait 120
+sx 3C 00 43
+wait 220
+sx 0E
+wait 120
+sx 3C 00 44
+wait 220
+sx 0E
+wait 120
+sx 3C 00 45
+wait 220
+sx 0E
+wait 120
+sx 3C 00 46
+wait 220
+sx 0E
+wait 120
+sx 3C 00 47
+wait 220
+sx 0E
+wait 120
+sx 3C 00 48
+wait 220
+sx 0E
+wait 120
+sx 3C 00 49
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 4F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 50
+wait 220
+sx 0E
+wait 120
+sx 3C 00 51
+wait 220
+sx 0E
+wait 120
+sx 3C 00 52
+wait 220
+sx 0E
+wait 120
+sx 3C 00 53
+wait 220
+sx 0E
+wait 120
+sx 3C 00 54
+wait 220
+sx 0E
+wait 120
+sx 3C 00 55
+wait 220
+sx 0E
+wait 120
+sx 3C 00 56
+wait 220
+sx 0E
+wait 120
+sx 3C 00 57
+wait 220
+sx 0E
+wait 120
+sx 3C 00 58
+wait 220
+sx 0E
+wait 120
+sx 3C 00 59
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 5F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 60
+wait 220
+sx 0E
+wait 120
+sx 3C 00 61
+wait 220
+sx 0E
+wait 120
+sx 3C 00 62
+wait 220
+sx 0E
+wait 120
+sx 3C 00 63
+wait 220
+sx 0E
+wait 120
+sx 3C 00 64
+wait 220
+sx 0E
+wait 120
+sx 3C 00 65
+wait 220
+sx 0E
+wait 120
+sx 3C 00 66
+wait 220
+sx 0E
+wait 120
+sx 3C 00 67
+wait 220
+sx 0E
+wait 120
+sx 3C 00 68
+wait 220
+sx 0E
+wait 120
+sx 3C 00 69
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 6F
+wait 220
+sx 0E
+wait 120
+sx 3C 00 70
+wait 220
+sx 0E
+wait 120
+sx 3C 00 71
+wait 220
+sx 0E
+wait 120
+sx 3C 00 72
+wait 220
+sx 0E
+wait 120
+sx 3C 00 73
+wait 220
+sx 0E
+wait 120
+sx 3C 00 74
+wait 220
+sx 0E
+wait 120
+sx 3C 00 75
+wait 220
+sx 0E
+wait 120
+sx 3C 00 76
+wait 220
+sx 0E
+wait 120
+sx 3C 00 77
+wait 220
+sx 0E
+wait 120
+sx 3C 00 78
+wait 220
+sx 0E
+wait 120
+sx 3C 00 79
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7A
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7B
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7C
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7D
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7E
+wait 220
+sx 0E
+wait 120
+sx 3C 00 7F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 00
+wait 220
+sx 0E
+wait 120
+sx 3C 01 01
+wait 220
+sx 0E
+wait 120
+sx 3C 01 02
+wait 220
+sx 0E
+wait 120
+sx 3C 01 03
+wait 220
+sx 0E
+wait 120
+sx 3C 01 04
+wait 220
+sx 0E
+wait 120
+sx 3C 01 05
+wait 220
+sx 0E
+wait 120
+sx 3C 01 06
+wait 220
+sx 0E
+wait 120
+sx 3C 01 07
+wait 220
+sx 0E
+wait 120
+sx 3C 01 08
+wait 220
+sx 0E
+wait 120
+sx 3C 01 09
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 0F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 10
+wait 220
+sx 0E
+wait 120
+sx 3C 01 11
+wait 220
+sx 0E
+wait 120
+sx 3C 01 12
+wait 220
+sx 0E
+wait 120
+sx 3C 01 13
+wait 220
+sx 0E
+wait 120
+sx 3C 01 14
+wait 220
+sx 0E
+wait 120
+sx 3C 01 15
+wait 220
+sx 0E
+wait 120
+sx 3C 01 16
+wait 220
+sx 0E
+wait 120
+sx 3C 01 17
+wait 220
+sx 0E
+wait 120
+sx 3C 01 18
+wait 220
+sx 0E
+wait 120
+sx 3C 01 19
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 1F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 20
+wait 220
+sx 0E
+wait 120
+sx 3C 01 21
+wait 220
+sx 0E
+wait 120
+sx 3C 01 22
+wait 220
+sx 0E
+wait 120
+sx 3C 01 23
+wait 220
+sx 0E
+wait 120
+sx 3C 01 24
+wait 220
+sx 0E
+wait 120
+sx 3C 01 25
+wait 220
+sx 0E
+wait 120
+sx 3C 01 26
+wait 220
+sx 0E
+wait 120
+sx 3C 01 27
+wait 220
+sx 0E
+wait 120
+sx 3C 01 28
+wait 220
+sx 0E
+wait 120
+sx 3C 01 29
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 2F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 30
+wait 220
+sx 0E
+wait 120
+sx 3C 01 31
+wait 220
+sx 0E
+wait 120
+sx 3C 01 32
+wait 220
+sx 0E
+wait 120
+sx 3C 01 33
+wait 220
+sx 0E
+wait 120
+sx 3C 01 34
+wait 220
+sx 0E
+wait 120
+sx 3C 01 35
+wait 220
+sx 0E
+wait 120
+sx 3C 01 36
+wait 220
+sx 0E
+wait 120
+sx 3C 01 37
+wait 220
+sx 0E
+wait 120
+sx 3C 01 38
+wait 220
+sx 0E
+wait 120
+sx 3C 01 39
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 3F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 40
+wait 220
+sx 0E
+wait 120
+sx 3C 01 41
+wait 220
+sx 0E
+wait 120
+sx 3C 01 42
+wait 220
+sx 0E
+wait 120
+sx 3C 01 43
+wait 220
+sx 0E
+wait 120
+sx 3C 01 44
+wait 220
+sx 0E
+wait 120
+sx 3C 01 45
+wait 220
+sx 0E
+wait 120
+sx 3C 01 46
+wait 220
+sx 0E
+wait 120
+sx 3C 01 47
+wait 220
+sx 0E
+wait 120
+sx 3C 01 48
+wait 220
+sx 0E
+wait 120
+sx 3C 01 49
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 4F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 50
+wait 220
+sx 0E
+wait 120
+sx 3C 01 51
+wait 220
+sx 0E
+wait 120
+sx 3C 01 52
+wait 220
+sx 0E
+wait 120
+sx 3C 01 53
+wait 220
+sx 0E
+wait 120
+sx 3C 01 54
+wait 220
+sx 0E
+wait 120
+sx 3C 01 55
+wait 220
+sx 0E
+wait 120
+sx 3C 01 56
+wait 220
+sx 0E
+wait 120
+sx 3C 01 57
+wait 220
+sx 0E
+wait 120
+sx 3C 01 58
+wait 220
+sx 0E
+wait 120
+sx 3C 01 59
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 5F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 60
+wait 220
+sx 0E
+wait 120
+sx 3C 01 61
+wait 220
+sx 0E
+wait 120
+sx 3C 01 62
+wait 220
+sx 0E
+wait 120
+sx 3C 01 63
+wait 220
+sx 0E
+wait 120
+sx 3C 01 64
+wait 220
+sx 0E
+wait 120
+sx 3C 01 65
+wait 220
+sx 0E
+wait 120
+sx 3C 01 66
+wait 220
+sx 0E
+wait 120
+sx 3C 01 67
+wait 220
+sx 0E
+wait 120
+sx 3C 01 68
+wait 220
+sx 0E
+wait 120
+sx 3C 01 69
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 6F
+wait 220
+sx 0E
+wait 120
+sx 3C 01 70
+wait 220
+sx 0E
+wait 120
+sx 3C 01 71
+wait 220
+sx 0E
+wait 120
+sx 3C 01 72
+wait 220
+sx 0E
+wait 120
+sx 3C 01 73
+wait 220
+sx 0E
+wait 120
+sx 3C 01 74
+wait 220
+sx 0E
+wait 120
+sx 3C 01 75
+wait 220
+sx 0E
+wait 120
+sx 3C 01 76
+wait 220
+sx 0E
+wait 120
+sx 3C 01 77
+wait 220
+sx 0E
+wait 120
+sx 3C 01 78
+wait 220
+sx 0E
+wait 120
+sx 3C 01 79
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7A
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7B
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7C
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7D
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7E
+wait 220
+sx 0E
+wait 120
+sx 3C 01 7F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 00
+wait 220
+sx 0E
+wait 120
+sx 3C 02 01
+wait 220
+sx 0E
+wait 120
+sx 3C 02 02
+wait 220
+sx 0E
+wait 120
+sx 3C 02 03
+wait 220
+sx 0E
+wait 120
+sx 3C 02 04
+wait 220
+sx 0E
+wait 120
+sx 3C 02 05
+wait 220
+sx 0E
+wait 120
+sx 3C 02 06
+wait 220
+sx 0E
+wait 120
+sx 3C 02 07
+wait 220
+sx 0E
+wait 120
+sx 3C 02 08
+wait 220
+sx 0E
+wait 120
+sx 3C 02 09
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 0F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 10
+wait 220
+sx 0E
+wait 120
+sx 3C 02 11
+wait 220
+sx 0E
+wait 120
+sx 3C 02 12
+wait 220
+sx 0E
+wait 120
+sx 3C 02 13
+wait 220
+sx 0E
+wait 120
+sx 3C 02 14
+wait 220
+sx 0E
+wait 120
+sx 3C 02 15
+wait 220
+sx 0E
+wait 120
+sx 3C 02 16
+wait 220
+sx 0E
+wait 120
+sx 3C 02 17
+wait 220
+sx 0E
+wait 120
+sx 3C 02 18
+wait 220
+sx 0E
+wait 120
+sx 3C 02 19
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 1F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 20
+wait 220
+sx 0E
+wait 120
+sx 3C 02 21
+wait 220
+sx 0E
+wait 120
+sx 3C 02 22
+wait 220
+sx 0E
+wait 120
+sx 3C 02 23
+wait 220
+sx 0E
+wait 120
+sx 3C 02 24
+wait 220
+sx 0E
+wait 120
+sx 3C 02 25
+wait 220
+sx 0E
+wait 120
+sx 3C 02 26
+wait 220
+sx 0E
+wait 120
+sx 3C 02 27
+wait 220
+sx 0E
+wait 120
+sx 3C 02 28
+wait 220
+sx 0E
+wait 120
+sx 3C 02 29
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 2F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 30
+wait 220
+sx 0E
+wait 120
+sx 3C 02 31
+wait 220
+sx 0E
+wait 120
+sx 3C 02 32
+wait 220
+sx 0E
+wait 120
+sx 3C 02 33
+wait 220
+sx 0E
+wait 120
+sx 3C 02 34
+wait 220
+sx 0E
+wait 120
+sx 3C 02 35
+wait 220
+sx 0E
+wait 120
+sx 3C 02 36
+wait 220
+sx 0E
+wait 120
+sx 3C 02 37
+wait 220
+sx 0E
+wait 120
+sx 3C 02 38
+wait 220
+sx 0E
+wait 120
+sx 3C 02 39
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 3F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 40
+wait 220
+sx 0E
+wait 120
+sx 3C 02 41
+wait 220
+sx 0E
+wait 120
+sx 3C 02 42
+wait 220
+sx 0E
+wait 120
+sx 3C 02 43
+wait 220
+sx 0E
+wait 120
+sx 3C 02 44
+wait 220
+sx 0E
+wait 120
+sx 3C 02 45
+wait 220
+sx 0E
+wait 120
+sx 3C 02 46
+wait 220
+sx 0E
+wait 120
+sx 3C 02 47
+wait 220
+sx 0E
+wait 120
+sx 3C 02 48
+wait 220
+sx 0E
+wait 120
+sx 3C 02 49
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 4F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 50
+wait 220
+sx 0E
+wait 120
+sx 3C 02 51
+wait 220
+sx 0E
+wait 120
+sx 3C 02 52
+wait 220
+sx 0E
+wait 120
+sx 3C 02 53
+wait 220
+sx 0E
+wait 120
+sx 3C 02 54
+wait 220
+sx 0E
+wait 120
+sx 3C 02 55
+wait 220
+sx 0E
+wait 120
+sx 3C 02 56
+wait 220
+sx 0E
+wait 120
+sx 3C 02 57
+wait 220
+sx 0E
+wait 120
+sx 3C 02 58
+wait 220
+sx 0E
+wait 120
+sx 3C 02 59
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 5F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 60
+wait 220
+sx 0E
+wait 120
+sx 3C 02 61
+wait 220
+sx 0E
+wait 120
+sx 3C 02 62
+wait 220
+sx 0E
+wait 120
+sx 3C 02 63
+wait 220
+sx 0E
+wait 120
+sx 3C 02 64
+wait 220
+sx 0E
+wait 120
+sx 3C 02 65
+wait 220
+sx 0E
+wait 120
+sx 3C 02 66
+wait 220
+sx 0E
+wait 120
+sx 3C 02 67
+wait 220
+sx 0E
+wait 120
+sx 3C 02 68
+wait 220
+sx 0E
+wait 120
+sx 3C 02 69
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 6F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 70
+wait 220
+sx 0E
+wait 120
+sx 3C 02 71
+wait 220
+sx 0E
+wait 120
+sx 3C 02 72
+wait 220
+sx 0E
+wait 120
+sx 3C 02 73
+wait 220
+sx 0E
+wait 120
+sx 3C 02 74
+wait 220
+sx 0E
+wait 120
+sx 3C 02 75
+wait 220
+sx 0E
+wait 120
+sx 3C 02 76
+wait 220
+sx 0E
+wait 120
+sx 3C 02 77
+wait 220
+sx 0E
+wait 120
+sx 3C 02 78
+wait 220
+sx 0E
+wait 120
+sx 3C 02 79
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7A
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7B
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7C
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7D
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7E
+wait 220
+sx 0E
+wait 120
+sx 3C 02 7F
+wait 220
+sx 0E
+wait 120
+sx 3C 02 11
+wait 400
+sx 29 00
+wait 200
+sx 2A
+wait 200
+sx 42
+wait 200

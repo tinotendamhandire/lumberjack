@@ -1,0 +1,22 @@
+# While Axe-Edit is connected via the proxy: change things from "outside" and watch Axe-Edit react.
+raw F0 7D 20 F7
+mark E1 PC -> 274
+raw B0 00 02
+raw C0 11
+wait 3000
+mark E2 PC -> 273
+raw C0 10
+wait 3000
+mark E3 scene CC34 -> scene 2
+raw B0 22 01
+wait 3000
+mark E4 scene CC34 -> scene 1
+raw B0 22 00
+wait 3000
+mark E5 Drive bypass CC49 127 (engage)
+raw B0 31 7F
+wait 3000
+mark E6 Drive bypass CC49 0 (bypass)
+raw B0 31 00
+wait 3000
+mark E7 end

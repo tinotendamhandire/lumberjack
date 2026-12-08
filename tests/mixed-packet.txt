@@ -1,0 +1,41 @@
+# The simulator's tuner-on: CC15 127 and the 0x38 SysEx in ONE MIDI packet (CoreMIDI says SysEx must not share a packet).
+# Ping after each to see whether the Mac -> Axe direction stops.
+sx 08
+wait 300
+mark 1: combined packet, tuner on
+raw B0 0F 7F F0 00 01 74 03 38 00 3E F7
+wait 600
+raw B0 0F 00
+wait 300
+sx 14
+wait 400
+mark 2: combined packet again
+raw B0 0F 7F F0 00 01 74 03 38 00 3E F7
+wait 600
+raw B0 0F 00
+wait 300
+sx 14
+wait 400
+mark 3: combined, then a param write and edited read like the knob
+raw B0 0F 7F F0 00 01 74 03 38 00 3E F7
+wait 600
+raw B0 0F 00
+wait 300
+sx 02 05 01 01 00 31 53 01 01
+wait 20
+sx 2A
+wait 300
+sx 14
+wait 400
+mark 4: two CCs in one packet (the looper buttons)
+raw B0 79 7F B0 79 00
+wait 300
+sx 14
+wait 400
+mark restore
+sx 3C 02 11
+wait 400
+sx 2A
+wait 300
+sx 14
+wait 400

@@ -1,0 +1,140 @@
+==== axe-desk: listening on "AXE-FX II MIDI Out" ====
+Listen-only. Use Axe-Edit or the Axe's front panel and watch the replies.
+[    0.000] > sx 0x08 F0 00 01 74 03 08 0E F7
+[    0.003] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[    1.505] ==== R: PC to bank 2 / PC 16 (expect 273 given the +1 offset seen)
+[    1.505] > raw B0 00 02
+[    1.505] > raw C0 10
+[    1.652] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    3.161] < tempo ~157.5 BPM (from 8 beats)
+[    3.509] ==== Q: query immediately after PC (is the preset loaded before the push?)
+[    3.509] > raw C0 11
+[    3.509] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    3.510] > sx 0x0F F0 00 01 74 03 0F 09 F7
+[    3.640] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[    3.641] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[    3.644] < PRESET NAME "Dripping Wet" (12 chars)
+               F0 00 01 74 03 0F 44 72 69 70 70 69 6E 67 20 57 65 74 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 00 00 50 F7
+[    5.011] > raw C0 10
+[    5.046] > sx 0x14 F0 00 01 74 03 14 12 F7
+[    5.046] > sx 0x0F F0 00 01 74 03 0F 09 F7
+[    5.159] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    5.160] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    5.164] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[    6.323] < tempo ~152.0 BPM (from 8 beats)
+[    6.551] ==== P: PC phase sweep (sends at +0/+100/.../+400 ms offsets)
+[    6.551] > raw C0 11
+[    6.681] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[    8.152] > raw C0 10
+[    8.610] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    9.486] < tempo ~151.9 BPM (from 8 beats)
+[    9.857] > raw C0 11
+[   10.110] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   11.661] > raw C0 10
+[   12.110] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   12.670] < tempo ~150.9 BPM (from 8 beats)
+[   13.565] > raw C0 11
+[   13.695] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   15.669] > raw C0 10
+[   16.033] < tempo ~142.9 BPM (from 8 beats)
+[   16.110] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   17.871] > raw C0 11
+[   18.110] < PRESET NUMBER 274
+               F0 00 01 74 03 14 02 12 02 F7
+[   19.175] < tempo ~153.0 BPM (from 8 beats)
+[   20.176] > raw C0 10
+[   20.610] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   22.131] < tempo ~162.6 BPM (from 8 beats)
+[   22.181] ==== B6: on 273, Drive 1 bypass CC49 127 then 0
+[   22.181] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   22.185] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[   22.185] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   22.681] > raw B0 31 7F
+[   24.184] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   24.188] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [ON ] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 03 62 30 2B 78 03 26 51 73 06 F7
+[   24.188] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   24.713] < tempo ~186.3 BPM (from 8 beats)
+[   25.188] > raw B0 31 00
+[   26.693] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   26.697] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[   26.697] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   27.294] < tempo ~186.3 BPM (from 8 beats)
+[   27.698] ==== B7: Drive 1 X/Y CC108 0 then 127
+[   27.698] > raw B0 6C 00
+[   29.201] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   29.206] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  Y  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 00 62 30 2B 78 03 26 51 73 06 F7
+[   29.206] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   29.876] < tempo ~186.3 BPM (from 8 beats)
+[   30.203] > raw B0 6C 7F
+[   31.709] > sx 0x0E F0 00 01 74 03 0E 08 F7
+[   31.714] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[   31.714] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[   32.457] < tempo ~186.3 BPM (from 8 beats)
+[   32.710] ==== Z
+[   32.711] > sx 0x14 F0 00 01 74 03 14 12 F7
+[   32.711] > sx 0x29 F0 00 01 74 03 29 7F 50 F7
+[   32.713] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[   32.713] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+---- message counts ----
+  blocks               5
+  firmware             1
+  preset name          2
+  preset number        14
+  scene                6
+  tempo beat           92

@@ -1,0 +1,8 @@
+[package]
+name = "ctl-core"
+version = "0.1.0"
+edition = "2021"
+description = "Punk Axe controller core: pure, no_std state machine shared by the ESP32-S3 firmware and the Mac simulator"
+
+[dependencies]
+axe-proto = { path = "../axe-proto" }   # only its generic MIDI byte parser (axe_proto::midi)

@@ -1,0 +1,7 @@
+[package]
+name = "axe-proto"
+version = "0.1.0"
+edition = "2021"
+description = "no_std MIDI byte parser and Axe-Fx II SysEx encoder/decoder"
+
+[dependencies]

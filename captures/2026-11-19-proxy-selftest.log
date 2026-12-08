@@ -1,0 +1,84 @@
+==== axe-desk proxy: "Axe Proxy" <-> Axe ====
+In Axe-Edit, set both MIDI input and output to "Axe Proxy". Tempo beats are counted, not printed.
+Press Enter to quit.
+[    0.262] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    0.347] x dropped non-Fractal SysEx from another app: F0 00 00 66 10 00 F7
+[    0.347] x dropped non-Fractal SysEx from another app: F0 00 00 66 11 00 F7
+[    0.347] x dropped non-Fractal SysEx from another app: F0 00 00 66 17 00 F7
+[    0.347] x dropped non-Fractal SysEx from another app: F0 00 00 66 17 13 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 13 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 13 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 00 F7
+[    0.348] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 13 00 F7
+[    0.349] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 00 F7
+[    0.349] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 13 00 F7
+[    0.349] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 00 F7
+[    0.349] x dropped non-Fractal SysEx from another app: F0 00 00 66 14 13 00 F7
+[    0.350] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 00 F7
+[    0.350] x dropped non-Fractal SysEx from another app: F0 00 00 66 15 13 00 F7
+[    0.764] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.113] > 0x08 firmware version
+               F0 00 01 74 03 08 0E F7
+[    1.115] < FIRMWARE 29.04
+               F0 00 01 74 03 08 1D 04 01 01 01 00 16 F7
+[    1.136] > 0x23 looper
+               F0 00 01 74 03 23 01 24 F7
+[    1.138] < RESPONSE to 0x23: code 0 (OK)
+               F0 00 01 74 03 64 23 00 41 F7
+[    1.157] > 0x14 preset number
+               F0 00 01 74 03 14 12 F7
+[    1.159] < PRESET NUMBER 273
+               F0 00 01 74 03 14 02 11 01 F7
+[    1.181] > 0x0F preset name
+               F0 00 01 74 03 0F 09 F7
+[    1.184] < PRESET NAME "Watching A Tragedy" (18 chars)
+               F0 00 01 74 03 0F 57 61 74 63 68 69 6E 67 20 41 20 54 72 61 67 65 64 79 20 20 20 20 20 20 20 20 20 20 20 20 20 00 19 F7
+[    1.205] > 0x0E preset blocks
+               F0 00 01 74 03 0E 08 F7
+[    1.209] < BLOCKS 6 in preset
+    [ON ] Amp 1                  id 106  X  bypass CC  37  X/Y CC 100
+    [ON ] Cab 1                  id 108  X  bypass CC  39  X/Y CC 102
+    [ON ] Cab 2                  id 109  X  bypass CC  40  X/Y CC 103
+    [ON ] Compressor 1           id 100  X  bypass CC  43  X/Y CC  - 
+    [off] Drive 1                id 133  X  bypass CC  49  X/Y CC 108
+    [ON ] Reverb 1               id 110  X  bypass CC  83  X/Y CC 116
+               F0 00 01 74 03 0E 03 4A 10 53 06 03 4E 18 63 06 03 50 1C 6B 06 03 56 7C 27 06 02 62 30 2B 78 03 26 51 73 06 F7
+[    1.209] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    1.227] > 0x29 scene
+               F0 00 01 74 03 29 7F 50 F7
+[    1.229] < SCENE 1 (raw 0)
+               F0 00 01 74 03 29 00 2F F7
+[    1.262] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    1.762] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.262] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    2.762] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.262] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    3.762] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+[    4.262] < LOOPER stopped pos 127%
+               F0 00 01 74 03 23 00 7F 5A F7
+---- message counts ----
+  < 0x08 firmware version              1
+  < 0x0E preset blocks                 1
+  < 0x0F preset name                   1
+  < 0x10 tempo beat                    14
+  < 0x14 preset number                 1
+  < 0x23 looper                        9
+  < 0x29 scene                         2
+  < 0x64 multipurpose response         1
+  > 0x08 firmware version              1
+  > 0x0E preset blocks                 1
+  > 0x0F preset name                   1
+  > 0x14 preset number                 1
+  > 0x23 looper                        1
+  > 0x29 scene                         1

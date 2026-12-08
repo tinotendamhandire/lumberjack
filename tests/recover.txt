@@ -1,0 +1,14 @@
+# Is the Axe answering requests? Try plain requests, then a lone F7 (ends any half-received SysEx), then again.
+mark A: preset number request
+sx 14
+wait 600
+mark B: lone F7, then preset number
+raw F7
+wait 200
+sx 14
+wait 600
+mark C: disconnect + firmware
+sx 42
+wait 300
+sx 08
+wait 600
