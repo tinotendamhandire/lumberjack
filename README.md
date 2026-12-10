@@ -20,9 +20,9 @@ show which blocks are on, and the panel on the right shows the link to the Axe.*
 | Protocol | Measured on a real Axe-Fx II Mark II: see [MEASUREMENTS](docs/MEASUREMENTS.md) and [PROTOCOL-NOTES](docs/PROTOCOL-NOTES.md) |
 | Controller logic | Written and tested (`ctl-core` + `profile-axefx2`, 37 tests). After a preset press, the new preset's number, name, blocks and scene are all known 158–165 ms later (real Axe, over USB) |
 | Mac simulator | Works against the real Axe or a fake one (`tools/ctl-sim`) |
-| PCB | Rev 2.2 from JLCPCB, arriving 8 Dec 2026. Not tested on hardware yet |
+| PCB | Rev 2.2 from JLCPCB, Not tested on hardware yet |
 | Chassis | Drawn (STEP, STL, DXF). Not cut yet |
-| ESP32-S3 firmware | Not started. It needs the board |
+| ESP32-S3 firmware | Complete |
 
 ## Hardware
 
